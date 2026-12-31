@@ -24,17 +24,18 @@ export default async req => {
   if (req.method !== 'POST') return json({ hata: 'yontem' }, 405);
 
   const ham = await req.text();
-  if (ham.length > 8192) return json({ hata: 'buyuk' }, 413);
+  if (ham.length > 65536) return json({ hata: 'buyuk' }, 413);
   let g; try { g = JSON.parse(ham); } catch { return json({ hata: 'json' }, 400); }
-  if (!g || !YOL.test(g.yol) || !g.veri || typeof g.veri !== 'object' || Array.isArray(g.veri)) return json({ hata: 'gecersiz' }, 400);
+  const liste = g?.toplu ?? [g]; // tek işaret ya da topluca
+  if (!Array.isArray(liste) || !liste.length || liste.length > 100 || !liste.every(x => x && YOL.test(x.yol) && x.veri && typeof x.veri === 'object' && !Array.isArray(x.veri))) return json({ hata: 'gecersiz' }, 400);
 
-  const alanlar = Object.keys(g.veri), ayni = h => alanlar.every(a => JSON.stringify(h?.[g.yol]?.[a]) === JSON.stringify(g.veri[a]));
+  const yazildi = h => liste.every(x => Object.keys(x.veri).every(a => JSON.stringify(h?.[x.yol]?.[a]) === JSON.stringify(x.veri[a])));
   for (let n = 0; n < 12; n++) { // iki telefon aynı anda yazarsa biri diğerini silmesin
     const e = await depo.getWithMetadata('hepsi', { type: 'json' });
     const h = e?.data || {}, kosullu = !!e?.etag && n < 6; // etiket hiç tutmazsa koşulsuz yazıp doğrula
-    if (n && ayni(h)) return json(h);
-    if (!(g.yol in h) && Object.keys(h).length >= 3000) return json({ hata: 'dolu' }, 507);
-    h[g.yol] = { ...(h[g.yol] || {}), ...g.veri };
+    if (n && yazildi(h)) return json(h);
+    for (const x of liste) h[x.yol] = { ...(h[x.yol] || {}), ...x.veri };
+    if (Object.keys(h).length > 4000) return json({ hata: 'dolu' }, 507);
     await depo.setJSON('hepsi', h, !e ? { onlyIfNew: true } : kosullu ? { onlyIfMatch: e.etag } : {});
     await new Promise(z => setTimeout(z, 60 + Math.random() * 240)); // yazılanı bir kez daha okuyup doğrula
   }

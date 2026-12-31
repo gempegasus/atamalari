@@ -20,7 +20,9 @@ async function istek(yontem,govde,kur){
  if(r.status===428){sor(true);throw{code:'kod'}}if(r.status===401){sor(false);throw{code:'kod'}}if(!r.ok)throw{code:'unavailable'};return r.json()}
 async function isaretCek(){const n=++sira;try{const h=await istek('GET');if(n===sira)al(h)}catch{}}
 let acik=false;
-function sor(ilk,hata){if(acik)return;acik=true;
+async function sor(ilk){if(acik)return;acik=true;
+ while(!window.atamaBen)await new Promise(z=>setTimeout(z,150)); // önce "Bu telefon kimin?"
+
  const d=document.createElement('dialog');d.innerHTML=`<form><h2>${ilk?'Ortak kodu belirle':'Ortak kodu gir'}</h2><p class="mut" style="margin-top:6px">${ilk?'İşaretler bu kodla korunur. Kodu diğer kişiye de ver, onun telefonunda da aynı işaretler görünür. En az 6 karakter olsun, başka yerde kullandığın bir şifreyi yazma.':'İşaretleri görmek ve kaydetmek için diğer kişiyle ortak kullandığınız kodu yaz.'}</p><label for="ortak-kod">Ortak kod</label><input class="in" id="ortak-kod" autocomplete="off" autocapitalize="none" minlength="6" maxlength="64" required><p role="alert" class="mut" id="ortak-hata" style="margin-top:8px"></p><div class="act"><button class="btn p">Devam et</button><button type="button" class="btn" style="grid-column:1/-1">Şimdilik yalnız ilanlara bak</button></div></form>`;
  document.body.append(d);d.showModal();
  const kapat=()=>{d.close();d.remove()};
@@ -30,6 +32,7 @@ function sor(ilk,hata){if(acik)return;acik=true;
   catch(x){kod=eski;d.querySelector('#ortak-hata').textContent=x.code==='kod'?'Kod yanlış, yeniden dene.':'Bağlanılamadı, yeniden dene.'}}}
 let sustur=false;
 const db={
+ async toplu(l){++sira;const n=sira,h=await istek('POST',{toplu:l});if(n===sira)al(h)},
  collection:ko=>({onSnapshot(f){const c=()=>{if(hazir[ko])f({docs:Object.keys(depo).filter(p=>p.startsWith(ko+'/')).map(p=>snap(p,depo[p])),metadata:{fromCache:false}})};(dinle[ko]??=[]).push(c);c()}}),
  doc:p=>({onSnapshot(f){const ko=p.split('/')[0],c=()=>{if(hazir[ko])f(snap(p,depo[p]))};(dinle[ko]??=[]).push(c);c()},
   async set(veri){++sira;const n=sira,h=await istek('POST',{yol:p,veri});if(n===sira)al(h)}})};
