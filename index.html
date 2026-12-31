@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atama takip panosu</title>
+<meta name="claude:search" content="Kamu personel alımı ilanlarını izleyen Türkçe takip panosu. İslam ve Hasan için iki renkli dosya klasörü yeni ilanları gösterir; kişiye uygun kadrolar, ilan detayı, uyan ve kontrol edilecek şartlar, kalan gün, başvurduklarım ve sonuç takibi vardır. Mor ve mercan renkli, altta sekme çubuğu olan uygulama görünümü. KPSS ilan takip sitesi, iş başvurusu takipçisi.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#16121f);--pap:light-dark(#f5f2fb,#231d30);--ink:light-dark(#1d1530,#f4f0fb);--mut:light-dark(#625a75,#b5abc9);--line:light-dark(#ddd6ea,#3a3150);
+--vi:#5636e8;--co:#ff7d5c;--vi-t:light-dark(#4a2bd6,#b3a2ff);--co-t:light-dark(#b23a17,#ff9d83);--red:#cf2437;--ok:light-dark(#0b6b3c,#7fe0ac);--ok-b:light-dark(#dcf5e6,#143a28);--ck:light-dark(#7a4d00,#ffd27a);--ck-b:light-dark(#fff0cc,#423210);--no:light-dark(#a01b2b,#ff9fa9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Onest,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}h2{font-size:23px;font-weight:800;line-height:1.15}h3{font-size:18px;font-weight:700;line-height:1.25}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit}.w{max-width:1080px;margin:auto;padding-inline:16px}
+:focus-visible{outline:3px solid var(--vi-t);outline-offset:2px}.mut{color:var(--mut);font-size:14px}[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{padding:18px 0 14px}header h1{font-size:22px;font-weight:800;line-height:1.1}
+nav{position:fixed;z-index:9;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:560px;padding:0 6px}
+nav a{height:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:13px;font-weight:500;color:var(--mut);position:relative}
+nav svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+nav a[aria-current]{color:var(--ink);font-weight:700}nav a[aria-current] svg{fill:color-mix(in srgb,currentColor 18%,transparent)}
+nav a.islam[aria-current]{color:var(--vi-t)}nav a.hasan[aria-current]{color:var(--co-t)}
+nav b{position:absolute;top:6px;left:calc(50% + 8px);min-width:20px;padding:0 5px;border-radius:10px;background:var(--red);color:#fff;font-size:13px;line-height:20px;text-align:center}
+.msg{padding:44px 12px;text-align:center;color:var(--mut)}
+#toast{position:fixed;z-index:10;inset:auto 12px calc(80px + env(safe-area-inset-bottom,0px));max-width:480px;margin:auto;background:var(--ink);color:var(--bg);border-radius:12px;padding:8px 8px 8px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;font-size:15px}
+#toast button{min-height:44px;border:0;border-radius:8px;background:var(--bg);color:var(--ink);padding:0 14px;font-weight:700}
+</style>
+<header class="w"><h1>Atama takip panosu</h1><p class="mut" id="scan"></p></header>
+<style>
+.fols{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+.fol{display:block;text-decoration:none;position:relative}
+.sheets{padding:0 18px;display:grid}
+.sheet{background:light-dark(#fff,#efeaf8);color:#1d1530;border:1px solid light-dark(#cfc6e2,#efeaf8);border-bottom:0;border-radius:10px 10px 0 0;padding:9px 14px 20px;margin-bottom:-12px;display:flex;justify-content:space-between;gap:12px;font-weight:700;font-size:15px}
+.sheet:nth-child(1){margin-inline:18px}.sheet:nth-child(2){margin-inline:9px}.sheet:only-child{margin-inline:0}
+.sheet span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sheet span+span{flex:none;color:#a01b2b}
+.tab{display:block;width:46%;height:22px;border-radius:12px 12px 0 0;margin-top:-2px;position:relative}
+.front{display:block;border-radius:0 16px 16px 16px;padding:18px 20px 20px;position:relative}
+.islam .tab,.islam .front,.top.islam{background:var(--vi);color:#fff}.hasan .tab,.hasan .front,.top.hasan{background:var(--co);color:#260d05}
+.front .n{display:flex;align-items:flex-end;gap:14px}.front .n b{font-size:88px;line-height:.8;font-weight:800;letter-spacing:-.04em}.front .n span{font-size:22px;line-height:1.15;font-weight:800}
+.front .s{display:block;margin-top:16px;font-size:15px}
+section{padding-top:34px}.hd{display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:space-between;align-items:baseline;margin-bottom:12px}.hd button,.lnk{border:0;background:none;padding:10px 0;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.row{display:grid;grid-template-columns:62px minmax(0,1fr);gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--line);text-decoration:none}
+.d{border-radius:12px;background:var(--pap);text-align:center;padding:8px 2px;font-size:13px;line-height:1.2}.d b{display:block;font-size:27px;line-height:1.05;font-weight:800}.d.hot{background:var(--red);color:#fff}.d.mid{background:var(--ck-b);color:var(--ck)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tag{font-size:13px;font-weight:700;border-radius:20px;padding:2px 10px;background:var(--pap)}.tag.islam{background:var(--vi);color:#fff}.tag.hasan{background:var(--co);color:#260d05}.tag.new{background:var(--red);color:#fff}.tag.ok{background:var(--ok-b);color:var(--ok)}.tag.ck{background:var(--ck-b);color:var(--ck)}
+.alert{display:block;text-decoration:none;background:var(--ok-b);color:var(--ok);border-radius:14px;padding:16px 18px;margin-bottom:10px;font-weight:700}
+</style>
+<style>
+.top{border-radius:18px;padding:20px}.top p{margin-top:4px;font-size:15px}.top .btn{margin-top:14px;border-color:currentColor;background:none}
+.btn{min-height:46px;display:inline-flex;align-items:center;justify-content:center;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:none;font-weight:700;text-decoration:none;text-align:center;line-height:1.2}
+.btn.p{background:var(--ink);color:var(--bg);border-color:var(--ink)}.btn.on{background:var(--ok-b);color:var(--ok);border-color:transparent}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--pap);border-radius:14px;padding:4px;margin-top:14px}.seg button{min-height:46px;border:0;background:none;border-radius:10px;font-weight:700;color:var(--mut)}.seg button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 4px #0003}
+.sw{display:flex;gap:14px;align-items:center;justify-content:space-between;min-height:48px;padding:14px 0 0;font-weight:500;cursor:pointer}.sw input{appearance:none;flex:none;width:54px;height:32px;border-radius:16px;background:var(--mut);position:relative;margin:0;cursor:pointer}.sw input::after{content:"";position:absolute;top:4px;left:4px;width:24px;height:24px;border-radius:50%;background:#fff;transition:left .15s}.sw input:checked{background:#16814c}.sw input:checked::after{left:26px}
+.cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,430px),1fr));align-items:start}
+.card{background:var(--pap);border-radius:18px;padding:18px}.card .h{display:grid;grid-template-columns:minmax(0,1fr) 72px;gap:12px;align-items:start}.card .h a{text-decoration:none}.card .d{background:var(--bg)}.card .d.hot{background:var(--red)}.card .d.mid{background:var(--ck-b)}
+.card .tag:not([class*=" "]){background:var(--bg)}
+.kad{margin-top:12px;border-top:1px solid var(--line);padding-top:12px}.kad strong{font-size:16px}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;font-size:15px;margin-top:8px}dt{color:var(--mut)}dd{font-weight:500}
+.sum{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.act{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.act .btn.p{grid-column:1/-1}
+details{border-top:1px solid var(--line);margin-top:24px;padding:14px 0 0}details+details{margin-top:14px}summary{cursor:pointer;font-weight:700;min-height:36px}details li{padding:8px 0;font-size:15px;display:flex;gap:12px;justify-content:space-between;align-items:center}
+.chk{display:grid;gap:8px;margin-top:10px}.chk li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;align-items:start}.chk svg{width:26px;height:26px}
+.box{background:var(--pap);border-radius:18px;padding:18px;margin-top:14px}.box h3+.mut{margin-top:4px}.box h4{margin:16px 0 0;font-size:15px}
+.tl{margin-top:10px}.tl li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:15px}.tl b{font-weight:700}
+.flt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,170px);gap:8px;padding-bottom:14px}@media(max-width:480px){.flt{grid-template-columns:minmax(0,1fr)}}
+.in{width:100%;min-height:48px;border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:0 14px;font-size:16px}
+dialog{border:0;border-radius:18px;padding:22px;width:min(440px,calc(100vw - 24px));background:var(--bg);color:var(--ink)}dialog::backdrop{background:#000a}dialog label{display:block;margin-top:12px;font-weight:700;font-size:14px}
+</style>
+<main id="app" class="w"><p class="msg">İlanlar yükleniyor…</p></main>
+<footer class="w mut" style="padding-top:36px">Resmî bir kurum sitesi değildir. Başvurmadan önce şartları ve son tarihi resmî ilandan doğrulayın: <a href="https://kamuilan.sbb.gov.tr">kamuilan.sbb.gov.tr</a></footer>
+<nav aria-label="Sekmeler"><div class="w">
+<a href="#panel"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg>Panel</a>
+<a href="#ilanlar"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7"/></svg>İlanlar</a>
+<a href="#islam" class="islam"><svg viewBox="0 0 24 24"><path d="M3 6h6l2 2h10v11H3z"/></svg>İslam<b id="nb-islam" hidden></b></a>
+<a href="#hasan" class="hasan"><svg viewBox="0 0 24 24"><path d="M3 6h6l2 2h10v11H3z"/></svg>Hasan<b id="nb-hasan" hidden></b></a></div></nav>
+<div id="toast" role="status" hidden><span></span><button>Geri al</button></div>
+<dialog id="dlg"><form id="pf"><h2 id="pf-t">Bilgiler</h2><p class="mut" style="margin-top:6px">Ne kadar dolu olursa eşleşme o kadar kesinleşir.</p>
+<label for="pf-puan">KPSS puanı</label><input class="in" id="pf-puan" type="number" step="0.001" min="0" max="100" inputmode="decimal" required>
+<label for="pf-bolum">Bölüm / lise alanı</label><input class="in" id="pf-bolum" placeholder="Örn. Elektrik, Büro yönetimi">
+<label for="pf-ehl">Ehliyet</label><select class="in" id="pf-ehl"><option value="yok">Yok</option><option value="var">Var, sınıfı girilmedi</option><option>B</option><option>C</option><option>CE</option><option>D</option></select>
+<label for="pf-cin">Cinsiyet</label><select class="in" id="pf-cin"><option value="">Belirtilmedi</option><option value="erkek">Erkek</option><option value="kadin">Kadın</option></select>
+<label for="pf-dog">Doğum tarihi</label><input class="in" id="pf-dog" type="date">
+<p id="pf-e" role="alert" class="mut" style="margin-top:8px"></p>
+<div class="act"><button class="btn p">Kaydet</button><button type="button" class="btn" id="pf-x" style="grid-column:1/-1">Vazgeç</button></div></form></dialog>
+<script src="veri.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),app=$('app'),KS=['islam','hasan'];
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const url=u=>/^https:\/\//.test(u||'')?esc(u):'';
+const low=s=>String(s||'').toLocaleLowerCase('tr');
+const sayi=n=>Number(n).toLocaleString('tr-TR');
+const EG={lise:'Ortaöğretim',onlisans:'Ön lisans',lisans:'Lisans'},SN={kazandi:'Kazandı',yedek:'Yedek',olmadi:'Olmadı'};
+const P={islam:{ad:'İslam',in:"İslam'ın",a:"İslam'a",egitim:'lise',puan:83,bolum:'',ehliyet:'yok',cinsiyet:'erkek',dogum:''},
+ hasan:{ad:'Hasan',in:"Hasan'ın",a:"Hasan'a",egitim:'onlisans',puan:76,bolum:'İlk ve Acil Yardım',ehliyet:'var',cinsiyet:'erkek',dogum:''}};
+const ES=['ilk ve acil yardım','paramedik','ambulans ve acil bakım','acil tıp'];
+const ILK='2026-12-26'; // bu tarihten sonra eklenenler "yeni" sayılır
+let db=null,ilan=[],kisi={islam:{},hasan:{}},hazir={},tarama=null,loaded=false,err='',q='',eg='',form=null,seg={islam:'acik',hasan:'acik'};
+const prof=k=>({...P[k],...(kisi[k].profil||{})}),destekAcik=k=>kisi[k].destek!==false;
+
+// --- tarih (Türkiye saati)
+const TR=o=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Istanbul',...o}).format(new Date());
+const bugun=()=>TR({year:'numeric',month:'2-digit',day:'2-digit'}),saat=()=>TR({hour:'2-digit',minute:'2-digit'});
+const gun=d=>Date.parse(d+'T00:00:00Z')/864e5,fark=d=>gun(d)-gun(bugun()),kalan=i=>fark(i.bitis);
+const acik=i=>{const k=kalan(i);return k>0||(k===0&&saat()<=(i.saat||'23:59'))};
+const fmt=(d,o={day:'numeric',month:'long'})=>new Intl.DateTimeFormat('tr-TR',{timeZone:'UTC',...o}).format(new Date(d+'T00:00:00Z'));
+const uzun=d=>fmt(d,{day:'numeric',month:'long',year:'numeric'});
+const sonSira=i=>i.bitis+(i.saat||'23:59');
+
+// --- eşleştirme: uyan / kontrol / red
+function bak(k,kad){
+ const p=prof(k),uy=[],ko=[],red=[];
+ if(!kad.egitim)ko.push('Öğrenim şartı kadroya göre değişiyor');
+ else if(kad.egitim!==p.egitim)return{s:'x',diger:true,uy,ko,red:[EG[kad.egitim]+' mezunu isteniyor']};
+ else uy.push(EG[kad.egitim]+' mezunu isteniyor');
+ const pn=String(p.puan).replace('.',',');
+ if(kad.kpss==null)ko.push(`Taban puan kaç? Puan ${pn}`);
+ else if(kad.kpssYok)uy.push('KPSS puanı aranmıyor');
+ else if(!kad.kpss)uy.push(`Taban puan yok, puan sıralamasıyla yerleştiriliyor. Puan ${pn}`);
+ else(kad.kpss>p.puan?red:uy).push(`KPSS ${kad.tur||''} en az ${kad.kpss}, puan ${pn}`);
+ if(kad.bolumler==null)ko.push('Bölüm şartı var mı?');
+ else if(!kad.bolumler.length)uy.push('Bölüm veya alan şartı yok');
+ else{const b=low(p.bolum),mine=!b?[]:ES.some(e=>b.includes(e))?ES:[b];
+  (kad.bolumler.some(x=>mine.some(m=>low(x).includes(m)||m.includes(low(x))))?uy:red).push('Aranan bölüm: '+kad.bolumler.join(', '))}
+ if(kad.cinsiyet){const t=kad.cinsiyet==='kadin'?'Yalnız kadın adaylar':'Yalnız erkek adaylar';(!p.cinsiyet?ko:kad.cinsiyet===p.cinsiyet?uy:red).push(t)}
+ if(kad.ehliyet){const c={B:['B'],C:['B','C'],CE:['B','C','CE'],D:['B','D']},t=kad.ehliyet+' sınıfı ehliyet';
+  p.ehliyet==='yok'?red.push(t+' isteniyor'):p.ehliyet==='var'?ko.push(`Ehliyet ${t.replace(' ehliyet','')} mı?`):((c[p.ehliyet]||[]).includes(kad.ehliyet)?uy:red).push(t+' isteniyor')}
+ const yas=(d,t,f)=>{if(d)(!p.dogum?ko:f(p.dogum)?uy:red).push(t+' '+uzun(d))};
+ yas(kad.enGecDogum,'Doğum tarihi en geç',x=>x<=kad.enGecDogum);yas(kad.enErkenDogum,'Doğum tarihi en erken',x=>x>=kad.enErkenDogum);
+ ko.push(...(kad.sart||[]));
+ return{s:red.length?'x':ko.length?'k':'u',uy,ko,red}}
+const uyan=(k,i,hepsi)=>(i.kadrolar||[]).map(kad=>({kad,r:bak(k,kad)})).filter(x=>x.r.s!=='x'&&(hepsi||destekAcik(k)||!x.kad.destek));
+const acikIlan=()=>ilan.filter(acik).sort((a,b)=>sonSira(a).localeCompare(sonSira(b)));
+const liste=k=>acikIlan().filter(i=>!kisi[k].basvuru?.[i.id]&&!kisi[k].uygunDegil?.[i.id]).map(i=>({i,m:uyan(k,i)})).filter(x=>x.m.length);
+const yeni=(k,i)=>(i.eklenme||'')>=ILK&&!kisi[k].gorulen?.[i.id];
+const basvurular=k=>Object.entries(kisi[k].basvuru||{}).map(([id,b])=>({id,b,i:ilan.find(x=>x.id===id)||{id,kurum:b.kurum,baslik:b.baslik,bitis:b.t,kadrolar:[]}}));
+const cikti=(k,x)=>x.i.sonuc?.durum==='aciklandi'&&!kisi[k].sonuc?.[x.id];
+
+// --- parçalar
+const gunKutu=i=>{const k=kalan(i);return!acik(i)?`<div class="d">kapandı<br>${fmt(i.bitis,{day:'numeric',month:'short'})}</div>`:`<div class="d ${k<=3?'hot':k<=7?'mid':''}">${k?`<b>${k}</b>gün kaldı`:'<b>0</b>bugün son'}</div>`};
+const basladi=i=>!i.baslangic||i.baslangic<bugun()||(i.baslangic===bugun()&&(!i.basSaat||saat()>=i.basSaat));
+const puanYaz=(kad,p)=>kad.kpss==null?'Resmî ilanda':kad.kpssYok?'Aranmıyor':!kad.kpss?`${kad.tur||''} puan sıralaması`:`${kad.tur||''} en az ${kad.kpss}${p?`, puanı ${String(p.puan).replace('.',',')}`:''}`;
+const bolYaz=k=>k.bolumler==null?'Resmî ilanda':k.bolumler.length?k.bolumler.join(', '):'Şart yok';
+const tarihYaz=i=>`${i.baslangic?fmt(i.baslangic)+(i.basSaat&&!basladi(i)?' '+i.basSaat:'')+' – ':'Son gün '}${fmt(i.bitis)}${i.saat?' '+i.saat:''}`;
+const dl=a=>`<dl>${a.filter(x=>x[1]).map(([t,d])=>`<dt>${t}</dt><dd>${esc(d)}</dd>`).join('')}</dl>`;
+const kisiTag=i=>KS.filter(k=>uyan(k,i).length).map(k=>`<span class="tag ${k}">${P[k].ad}</span>`).join('');
+const satir=(i,h)=>`<a class="row" href="#${h||'ilan'}-${esc(i.id)}">${gunKutu(i)}<div><h3>${esc(i.kurum)}</h3><p class="mut">${esc(i.baslik)}${i.il?' · '+esc(i.il):''}</p><div class="tags" style="margin-top:6px">${kisiTag(i)}</div></div></a>`;
+const ozet=r=>`<div class="sum">${r.uy.length?`<span class="tag ok">${r.uy.length} şart uyuyor</span>`:''}${r.ko.length?`<span class="tag ck">${r.ko.length} şartı kontrol et</span>`:'<span class="tag ok">Uygun</span>'}</div>`;
+function dugme(k,i){const b=kisi[k].basvuru?.[i.id],u=kisi[k].uygunDegil?.[i.id];
+ return `<button class="btn ${b?'on':''}" data-bas="${k}|${esc(i.id)}">${b?'Başvuruldu, geri al':'Başvurdum'}</button>${b?'':`<button class="btn" data-ud="${k}|${esc(i.id)}">${u?'Listeye geri al':'İnceledim, uygun değil'}</button>`}`}
+function kart(k,{i,m}){const p=prof(k);
+ return `<article class="card"><div class="h"><a href="#${k}-${esc(i.id)}">${yeni(k,i)?'<span class="tag new">Yeni</span>':''}<h3 style="margin-top:4px">${esc(i.kurum)}</h3><p>${esc(i.baslik)}</p></a>${gunKutu(i)}</div>${dl([['Başvuru',tarihYaz(i)],['Yer',i.basvuru],['İl',i.il]])}
+ ${m.map(({kad,r})=>`<div class="kad"><strong>${esc(kad.unvan)}</strong>${dl([['Kadro',kad.adet?sayi(kad.adet)+' kişi':''],['KPSS',puanYaz(kad,p)],['Öğrenim',EG[kad.egitim]||'Kadroya göre'],['Bölüm',bolYaz(kad)],['Kontrol',r.ko.filter(x=>!x.startsWith('Bölüm')).slice(0,2).join('; ')]])}${ozet(r)}</div>`).join('')}
+ <div class="act"><a class="btn p" href="#${k}-${esc(i.id)}">İlan detayını aç</a>${dugme(k,i)}</div></article>`}
+const kartlar=(k,l)=>`<div class="cards">${l.map(x=>kart(k,x)).join('')}</div>`;
+
+// --- sonuç takibi
+function sonuc(i){const s=i.sonuc||{},f=s.tarih?fark(s.tarih):null,u=url(s.url);
+ return `<p style="margin-top:10px"><strong>${s.durum==='aciklandi'?`Sonuç açıklandı${s.tarih?', '+fmt(s.tarih):''}`:f==null?'Sonuç tarihi henüz duyurulmadı':f>0?`Sonuç ${fmt(s.tarih)}, ${f} gün kaldı`:`Sonuç tarihi ${fmt(s.tarih)}, duyuru bekleniyor`}</strong></p>${s.not?`<p class="mut">${esc(s.not)}</p>`:''}${(i.takvim||[]).length?`<ul class="tl">${i.takvim.map(t=>`<li><b>${fmt(t.tarih,{day:'numeric',month:'short'})}${t.bitis?' – '+fmt(t.bitis,{day:'numeric',month:'short'}):''}</b><span>${esc(t.ad)}${fark(t.bitis||t.tarih)<0?' (geçti)':''}</span></li>`).join('')}</ul>`:''}${u?`<a class="lnk" style="display:inline-block" href="${u}" target="_blank" rel="noopener">${s.durum==='aciklandi'?'Sonucu aç':'Duyuru sayfası'}</a>`:''}`}
+const sonucSec=(k,id)=>`<label class="mut" for="sn-${k}-${esc(id)}" style="display:block;margin:12px 0 4px">${P[k].in} sonucu</label><select class="in" id="sn-${k}-${esc(id)}" data-sn="${k}|${esc(id)}"><option value="">Bekleniyor</option>${Object.entries(SN).map(([v,t])=>`<option value="${v}" ${kisi[k].sonuc?.[id]===v?'selected':''}>${t}</option>`).join('')}</select>`;
+function basvuruKart(k,x){return `<article class="card"><div class="h"><a href="#${k}-${esc(x.id)}"><span class="tag ok">Başvuru ${x.b.t?fmt(x.b.t):''}</span><h3 style="margin-top:6px">${esc(x.i.kurum)}</h3><p>${esc(x.i.baslik)}</p></a>${gunKutu(x.i)}</div>${sonuc(x.i)}${sonucSec(k,x.id)}<div class="act"><a class="btn p" href="#${k}-${esc(x.id)}">İlan detayını aç</a><button class="btn" style="grid-column:1/-1" data-bas="${k}|${esc(x.id)}">Başvuruyu geri al</button></div></article>`}
+
+// --- sayfalar
+function panel(){
+ const L=Object.fromEntries(KS.map(k=>[k,liste(k)]));
+ const fol=k=>{const l=L[k],y=l.filter(x=>yeni(k,x.i)),g=(y.length?y:l).slice(0,3).reverse(),b=basvurular(k).length;
+  return `<a class="fol ${k}" href="#${k}"><span class="sheets">${g.map(x=>`<span class="sheet"><span>${esc(x.i.kurum)}</span><span>${kalan(x.i)?kalan(x.i)+' gün':'bugün'}</span></span>`).join('')}</span><span class="tab"></span><span class="front"><span class="n"><b>${y.length||l.length}</b><span>${y.length?`${P[k].ad} için<br>${y.length} yeni alım`:`${P[k].ad} için<br>açık alım`}</span></span><span class="s">${l.length} açık alım${y.length?`, ${y.length} tanesi görülmedi`:', hepsi görüldü'}. ${b?b+' başvuru takipte.':'Takipte başvuru yok.'}</span></span></a>`};
+ const al=KS.flatMap(k=>basvurular(k).filter(x=>cikti(k,x)).map(x=>`<a class="alert" href="#${k}-${esc(x.id)}">${P[k].in} başvurduğu ${esc(x.i.kurum)} sonucu açıklandı</a>`)).join('');
+ const son=acikIlan().filter(i=>KS.some(k=>L[k].some(x=>x.i.id===i.id))).slice(0,6);
+ return `${al}<div class="fols">${KS.map(fol).join('')}</div><section><div class="hd"><h2>Önce kapanacaklar</h2><a class="lnk" href="#ilanlar">Tüm ${acikIlan().length} ilan</a></div>${son.map(i=>satir(i)).join('')||'<p class="msg">Şu an ikisine de uyan açık ilan yok.</p>'}</section>`}
+
+function kisiSay(k){
+ const p=prof(k),l=liste(k),b=basvurular(k),y=l.filter(x=>yeni(k,x.i)),d=l.filter(x=>!yeni(k,x.i));
+ const ehl={yok:'',var:'ehliyeti var'}[p.ehliyet]??p.ehliyet+' sınıfı ehliyet';
+ let ic;
+ if(seg[k]==='basvuru'){
+  b.sort((x,z)=>cikti(k,z)-cikti(k,x)||(x.i.sonuc?.tarih||'9').localeCompare(z.i.sonuc?.tarih||'9'));
+  ic=`<section><h2 style="margin-bottom:12px">Başvurduklarım</h2>${b.length?`<div class="cards">${b.map(x=>basvuruKart(k,x)).join('')}</div>`:'<p class="msg">Henüz başvuru yok. Bir ilanda “Başvurdum” deyince burada görünür ve sonucu takip edilir.</p>'}</section>`;
+ }else{
+  const gizli=acikIlan().reduce((n,i)=>n+uyan(k,i,true).filter(x=>x.kad.destek).length,0);
+  const ud=ilan.filter(i=>kisi[k].uygunDegil?.[i.id]&&acik(i));
+  const red=acikIlan().flatMap(i=>(i.kadrolar||[]).map(kad=>({i,kad,r:bak(k,kad)})).filter(x=>x.r.s==='x'&&!x.r.diger));
+  ic=`<label class="sw"><span>Temizlik ve destek personeli alımlarını göster <span class="mut">(${gizli} kadro)</span></span><input type="checkbox" role="switch" id="destek-${k}" data-destek="${k}" ${destekAcik(k)?'checked':''}></label>
+  ${y.length?`<section><div class="hd"><h2>Görmediğim yeni ilanlar (${y.length})</h2><button data-gor="${k}">Hepsini görüldü say</button></div>${kartlar(k,y)}</section>`:''}
+  <section><div class="hd"><h2>${y.length?'Diğer açık':'Açık'} ilanlar (${d.length})</h2><span class="mut">Az gün kalan üstte</span></div>${d.length?kartlar(k,d):`<p class="msg">${l.length?'Gördüğün başka açık ilan yok.':'Şu an uygun açık alım yok. Yeni ilan gelince burada görünür.'}</p>`}</section>
+  ${ud.length?`<details><summary>Uygun değil dediklerin (${ud.length})</summary><ul>${ud.map(i=>`<li><a href="#${k}-${esc(i.id)}">${esc(i.kurum)}</a><button class="btn" data-ud="${k}|${esc(i.id)}">Geri al</button></li>`).join('')}</ul></details>`:''}
+  ${red.length?`<details><summary>Şartı tutmayan ${red.length} kadro</summary><ul>${red.map(x=>`<li><span><strong>${esc(x.i.kurum)}</strong>, ${esc(x.kad.unvan)}: ${x.r.red.map(esc).join('; ')}</span></li>`).join('')}</ul></details>`:''}`}
+ return `<div class="top ${k}"><h2>${p.ad}</h2><p>${[EG[p.egitim]+' mezunu',p.bolum,'KPSS '+String(p.puan).replace('.',','),ehl].filter(Boolean).map(esc).join(' · ')}</p><button class="btn" data-edit="${k}">Bilgileri düzenle</button></div>
+ <div class="seg"><button data-seg="${k}|acik" aria-pressed="${seg[k]==='acik'}">Açık alımlar (${l.length})</button><button data-seg="${k}|basvuru" aria-pressed="${seg[k]==='basvuru'}">Başvurduklarım (${b.length})</button></div>${ic}`}
+
+const IK={u:'<svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="12" fill="var(--ok-b)"/><path d="m8 13.500 3.500 3.500L18.500 9.500" fill="none" stroke="var(--ok)" stroke-width="2.600" stroke-linecap="round"/></svg>',k:'<svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="12" fill="var(--ck-b)"/><path d="M13 7v7.500M13 18.500v.1" stroke="var(--ck)" stroke-width="2.800" stroke-linecap="round"/></svg>',x:'<svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="12" fill="none" stroke="var(--no)" stroke-width="2"/><path d="m9 9 8 8M17 9l-8 8" stroke="var(--no)" stroke-width="2.400" stroke-linecap="round"/></svg>'};
+const chk=(a,t)=>`<ul class="chk">${a.map(x=>`<li>${IK[t]}<span>${esc(x)}</span></li>`).join('')}</ul>`;
+function detay(k,id){
+ const i=ilan.find(x=>x.id===id);if(!i)return `<p class="msg">Bu ilan artık kayıtlı değil. <a href="#panel">Panele dön</a></p>`;
+ const kim=k==='ilan'?KS:[k];
+ return `<a class="lnk" style="display:inline-block;padding-top:0" href="#${k==='ilan'?'ilanlar':k}" data-geri>Geri</a>
+ <div class="card"><div class="h"><div><h2>${esc(i.kurum)}</h2><p style="margin-top:4px">${esc(i.baslik)}</p></div>${gunKutu(i)}</div>${dl([['Başvuru',tarihYaz(i)],['Durum',!acik(i)?'Başvuru kapandı':basladi(i)?'Başvuru açık':`${fmt(i.baslangic)}${i.basSaat?' '+i.basSaat:''} açılıyor`],['Başvuru yeri',i.basvuru],['İl',i.il],['Toplam',i.toplam?sayi(i.toplam)+' kişi':'']])}${i.uyari?`<p class="tag ck" style="border-radius:12px;padding:10px 12px;margin-top:14px;font-weight:500;font-size:15px">${esc(i.uyari)}</p>`:''}
+ <div class="act">${url(i.url)?`<a class="btn p" href="${url(i.url)}" target="_blank" rel="noopener">Resmî ilana git</a>`:''}${k==='ilan'?'':dugme(k,i)}</div></div>
+ ${kim.map(z=>{const h=(i.kadrolar||[]).map(kad=>({kad,r:bak(z,kad)})),m=h.filter(x=>x.r.s!=='x'),r=h.filter(x=>x.r.s==='x');
+  return `<section><h2>${m.length?`${P[z].a} uyan ${m.length} kadro`:`${P[z].a} uyan kadro yok`}</h2>${m.map(({kad,r})=>`<div class="box"><h3>${esc(kad.unvan)}</h3><p class="mut">${[kad.adet?sayi(kad.adet)+' kişi':'',kad.destek?'Destek personeli':''].filter(Boolean).join(' · ')}</p><h4>Uyan şartlar</h4>${chk(r.uy,'u')}${r.ko.length?`<h4>Kontrol etmen gerekenler</h4>${chk(r.ko,'k')}`:''}${kad.bilgi?.length?`<h4>Bilgi</h4><p style="margin-top:6px;font-size:15px">${kad.bilgi.map(esc).join('. ')}</p>`:''}</div>`).join('')}
+  ${r.length?`<details><summary>Uymayan ${r.length} kadro ve nedeni</summary>${r.map(({kad,r})=>`<div style="padding:10px 0"><strong>${esc(kad.unvan)}</strong>${kad.adet?` <span class="mut">${sayi(kad.adet)} kişi</span>`:''}${chk(r.red,'x')}</div>`).join('')}</details>`:''}${k==='ilan'&&m.length?`<div class="act"><a class="btn" style="grid-column:1/-1" href="#${z}-${esc(id)}">${P[z].in} sayfasında işaretle</a></div>`:''}</section>`}).join('')}
+ <section><h2>Sonuç ve takvim</h2><div class="box">${sonuc(i)}${k!=='ilan'&&kisi[k].basvuru?.[id]?sonucSec(k,id):''}</div></section>
+ <p class="mut" style="margin-top:18px">Kaynak: ${esc(String(i.kaynak||'belirtilmedi').replace(/^https?:\/\/(www\.)?([^/]+).*/,'$2'))}. Listede olmayan genel şartlar resmî ilanda yazar.</p>`}
+
+function ilanlar(){return `<div class="flt"><input class="in" id="ara" type="search" aria-label="İlanlarda ara" placeholder="Kurum, il veya kadro ara" value="${esc(q)}"><select class="in" id="eg" aria-label="Öğrenim düzeyi"><option value="">Tüm öğrenim</option>${Object.entries(EG).map(([v,t])=>`<option value="${v}" ${eg===v?'selected':''}>${t}</option>`).join('')}</select></div><div id="li">${liHtml()}</div>`}
+function liHtml(){const l=acikIlan().filter(i=>(!q||low([i.kurum,i.baslik,i.il,...(i.kadrolar||[]).map(k=>k.unvan)].join(' ')).includes(low(q)))&&(!eg||(i.kadrolar||[]).some(k=>!k.egitim||k.egitim===eg)));
+ return `<p class="mut" style="padding-bottom:10px">${l.length} açık ilan, az gün kalan üstte</p>`+(l.map(i=>satir(i)).join('')||'<p class="msg">Aramaya uyan ilan yok.</p>')}
+
+// --- yönlendirme ve çizim
+function yer(){const h=location.hash.slice(1),m=h.match(/^(islam|hasan|ilan)-(.+)$/);return m?{t:'detay',k:m[1],id:m[2]}:{t:['ilanlar','islam','hasan'].includes(h)?h:'panel'}}
+function ciz(){
+ const s=yer(),akt=s.t==='detay'?(s.k==='ilan'?'ilanlar':s.k):s.t;
+ document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+akt?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(!loaded){app.innerHTML=`<p class="msg">${esc(err||'İlanlar yükleniyor…')}</p>`;return}
+ for(const k of KS){const n=liste(k).filter(x=>yeni(k,x.i)).length+basvurular(k).filter(x=>cikti(k,x)).length;$('nb-'+k).hidden=!n;$('nb-'+k).textContent=n}
+ if(tarama?.zaman)$('scan').textContent='Son güncelleme: '+new Intl.DateTimeFormat('tr-TR',{timeZone:'Europe/Istanbul',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}).format(new Date(tarama.zaman));
+ if(s.t==='ilanlar'&&$('li')){$('li').innerHTML=liHtml();return}
+ const f=document.activeElement?.id;
+ app.innerHTML=s.t==='panel'?panel():s.t==='ilanlar'?ilanlar():s.t==='detay'?detay(s.k,s.id):kisiSay(s.t);
+ if(f&&$(f)&&app.contains($(f)))$(f).focus({preventScroll:true});
+ // detayı açılan ilan görülmüş sayılır
+ if(s.t==='detay'&&s.k!=='ilan'&&hazir[s.k]){const i=ilan.find(x=>x.id===s.id);if(i&&yeni(s.k,i))yaz(s.k,{gorulen:{...kisi[s.k].gorulen,[i.id]:1}})}
+}
+// --- kayıt
+const kuyruk={};let tt;
+function bildir(m,geri){const t=$('toast');t.firstChild.textContent=m;t.lastChild.hidden=!geri;t.lastChild.onclick=()=>{t.hidden=true;geri()};t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,6000)}
+function yaz(k,d){
+ if(!hazir[k]){bildir('Kayıtlar yükleniyor, birazdan yeniden dene');ciz();return}
+ kisi[k]={...kisi[k],...d};ciz();
+ if(!db){try{localStorage.setItem('atama-'+k,JSON.stringify(kisi[k]))}catch{}return}
+ const v=kisi[k];kuyruk[k]=(kuyruk[k]||Promise.resolve()).then(()=>db.doc('kisiler/'+k).set(v)).catch(()=>bildir('Kaydedilemedi. İnternetini kontrol edip yeniden dene.'));
+}
+const degis=(k,a,id,v)=>{const m={...(kisi[k][a]||{})};v===undefined?delete m[id]:m[id]=v;return m};
+const kay={};let once=location.hash;
+addEventListener('hashchange',()=>{kay[once]=kaySon;once=location.hash;ciz();scrollTo(0,yer().t==='detay'?0:kay[once]||0)});
+let kaySon=0;addEventListener('scroll',()=>{if(location.hash===once)kaySon=scrollY},{passive:true});
+document.querySelector('nav').addEventListener('click',e=>{const a=e.target.closest('a');if(a){kay[a.getAttribute('href')]=0;if(a.getAttribute('href')===location.hash)scrollTo(0,0)}});
+app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const D=b.dataset,[k,id]=(D.bas||D.ud||D.seg||'').split('|'),i=ilan.find(x=>x.id===id);
+ if(D.gor){const g={...kisi[D.gor].gorulen};liste(D.gor).forEach(x=>g[x.i.id]=1);yaz(D.gor,{gorulen:g})}
+ if(D.seg){seg[k]=id;ciz()}
+ if(D.edit)ac(D.edit);
+ if(D.bas){const v=kisi[k].basvuru?.[id],es={basvuru:kisi[k].basvuru||{},uygunDegil:kisi[k].uygunDegil||{},sonuc:kisi[k].sonuc||{}};
+  yaz(k,v?{basvuru:degis(k,'basvuru',id),sonuc:degis(k,'sonuc',id)}:{basvuru:degis(k,'basvuru',id,{t:bugun(),kurum:i?.kurum||'',baslik:i?.baslik||''}),uygunDegil:degis(k,'uygunDegil',id)});
+  if(hazir[k])bildir(v?'Başvuru geri alındı':'Başvurduklarım bölümüne eklendi',()=>yaz(k,es))}
+ if(D.ud){const v=kisi[k].uygunDegil?.[id],es=kisi[k].uygunDegil||{};yaz(k,{uygunDegil:degis(k,'uygunDegil',id,v?undefined:bugun())});if(hazir[k])bildir(v?'İlan listeye geri alındı':'Uygun değil olarak ayrıldı',()=>yaz(k,{uygunDegil:es}))}
+});
+app.addEventListener('change',e=>{const D=e.target.dataset;if(D.destek)yaz(D.destek,{destek:e.target.checked});
+ if(D.sn){const[k,id]=D.sn.split('|');yaz(k,{sonuc:degis(k,'sonuc',id,e.target.value||undefined)})}
+ if(e.target.id==='eg'){eg=e.target.value;$('li').innerHTML=liHtml()}});
+app.addEventListener('input',e=>{if(e.target.id==='ara'){q=e.target.value;$('li').innerHTML=liHtml()}});
+const F=['puan','bolum','ehl','cin','dog'];
+function ac(k,v){form=k;const p=prof(k);$('pf-t').textContent=p.ad+' bilgileri';$('pf-e').textContent='';(v||[p.puan,p.bolum,p.ehliyet,p.cinsiyet,p.dogum]).forEach((x,n)=>$('pf-'+F[n]).value=x);if(!$('dlg').open)$('dlg').showModal()}
+$('pf-x').onclick=()=>$('dlg').close();$('dlg').onclose=()=>{form=null};
+$('pf').addEventListener('submit',e=>{e.preventDefault();const n=parseFloat($('pf-puan').value);if(!(n>=0&&n<=100)){$('pf-e').textContent='KPSS puanı 0 ile 100 arasında olmalı.';return}
+ yaz(form,{profil:{puan:n,bolum:$('pf-bolum').value.trim(),ehliyet:$('pf-ehl').value,cinsiyet:$('pf-cin').value,dogum:$('pf-dog').value}});$('dlg').close()});
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({q,eg,seg,form,v:form?F.map(f=>$('pf-'+f).value):null}));
+const basla=d=>{q=d?.q||'';eg=d?.eg||'';if(d?.seg)seg=d.seg;ciz();if(d?.form&&P[d.form])ac(d.form,d.v)};
+hot?.ready?hot.ready(basla):basla(hot?.data);
+const gecerli=i=>/^\d{4}-\d\d-\d\d$/.test(i.bitis)&&/^[\w-]+$/.test(i.id);
+
+(async()=>{
+ if(window.VERI){ // indirilen kopya: ilanlar veri.js içinden, işaretler bu tarayıcıda
+  for(const k of KS){try{kisi[k]=JSON.parse(localStorage.getItem('atama-'+k))||{}}catch{}hazir[k]=true}
+  ilan=VERI.ilanlar.filter(gecerli);tarama=VERI.tarama;loaded=true;ciz();setInterval(ciz,6e5);return}
+ const T=setTimeout(()=>{if(!loaded){err='İlanlar henüz gelmedi. Claude hesabınla giriş yaptığından emin olup sayfayı yeniden aç.';ciz()}},10000);
+ db=window.claude?.use?await claude.use('db').catch(()=>null):null;
+ if(!db){err='İlan verisine ulaşılamadı. Sayfayı Claude hesabınla aç.';ciz();return}
+ db.collection('ilanlar').onSnapshot(s=>{if(!s.docs.length&&s.metadata?.fromCache)return;clearTimeout(T);ilan=s.docs.map(d=>({...d.data(),id:d.id})).filter(gecerli);loaded=true;ciz()},()=>{if(!loaded){clearTimeout(T);err='İlanlar okunamadı. Biraz sonra yeniden aç.';ciz()}});
+ db.doc('durum/tarama').onSnapshot(s=>{if(s.exists){tarama=s.data();ciz()}},()=>{});
+ for(const k of KS)db.doc('kisiler/'+k).onSnapshot(s=>{if(!s.exists&&s.metadata?.fromCache)return;hazir[k]=true;if(s.exists)kisi[k]={...s.data()};ciz()},()=>{});
+ setInterval(ciz,6e5);
+})();
+}
+</script></body></html>

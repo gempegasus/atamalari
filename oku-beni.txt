@@ -1,0 +1,11 @@
+ATAMA TAKİP PANOSU
+
+Açmak için: zip'i klasöre çıkarın, index.html dosyasını tarayıcıda açın.
+(iPhone'da zip içinden doğrudan açılınca veri.js yüklenmeyebilir; bilgisayarda açın ya da bir web alanına yükleyin.)
+
+index.html : sitenin kendisi (tasarım ve kod)
+veri.js    : 30 Aralık 2026 01.05 itibarıyla kayıtlı 29 ilan
+
+- Bu kopya kendiliğinden güncellenmez. Otomatik güncellenen sürüm Claude'daki panodur.
+- "Başvurdum" ve "uygun değil" işaretleri yalnız kullanılan tarayıcıda saklanır, Claude'daki panoyla eşitlenmez.
+- Resmî bir kurum sitesi değildir. Başvurmadan önce resmî ilanı kontrol edin.
