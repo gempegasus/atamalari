@@ -1,0 +1,3152 @@
+{
+ "tarama": {
+  "zaman": "2026-12-31T06:04:00.000Z"
+ },
+ "ilanlar": [
+  {
+   "baslangic": "2026-12-15",
+   "baslik": "3 sözleşmeli bilişim personeli alımı",
+   "basvuru": "Resmî ilanda",
+   "bitis": "2026-12-30",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Ankara",
+   "kadrolar": [
+    {
+     "adet": 3,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": null,
+     "tur": "P3",
+     "unvan": "Bilişim Personeli"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "Hacettepe Üniversitesi",
+   "toplam": 3,
+   "url": "https://kpss.digital/kadro-bulucu/ilan/hacettepe-universitesi-3-sozlesmeli-bilisim-personeli-alimi-20261215/",
+   "id": "hacettepe-bilisim"
+  },
+  {
+   "baslangic": "2026-10-20",
+   "baslik": "1 tekniker alımı (elektrik)",
+   "basvuru": "Resmî ilanda",
+   "bitis": "2026-12-30",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "İstanbul",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bilgi": [
+      "Ön lisans mezunları da başvurabiliyor"
+     ],
+     "bolumler": [
+      "Elektrik"
+     ],
+     "egitim": "lise",
+     "kpss": 0,
+     "kpssYok": true,
+     "unvan": "Tekniker (Elektrik)"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "İSBAK (İBB iştiraki)",
+   "sonuc": {
+    "durum": "bekleniyor"
+   },
+   "toplam": 1,
+   "url": "https://kpss.digital/kadro-bulucu/ilan/istanbul-bilisim-ve-akilli-kent-teknolojileri-a-1-tekniker-alimi-elektrik-20261020/",
+   "id": "isbak-tekniker"
+  },
+  {
+   "baslangic": "2026-12-16",
+   "baslik": "6 sözleşmeli restoratör alımı",
+   "basvuru": "Resmî ilanda",
+   "bitis": "2026-12-30",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Muğla, Ankara",
+   "kadrolar": [
+    {
+     "adet": 6,
+     "bolumler": null,
+     "egitim": "onlisans",
+     "kpss": 0,
+     "kpssYok": true,
+     "sart": [
+      "Aranan bölüm ve deneyim resmî ilanda"
+     ],
+     "unvan": "Restoratör"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "Kültür ve Turizm Bakanlığı",
+   "sonuc": {
+    "durum": "bekleniyor"
+   },
+   "toplam": 6,
+   "url": "https://kpss.digital/kadro-bulucu/ilan/kultur-ve-turizm-bakanligi-6-sozlesmeli-restorator-alimi-20261216/",
+   "id": "kultur-restorator"
+  },
+  {
+   "baslik": "Çevre ve şehircilik uzman yardımcılığı",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2026-12-31",
+   "il": "Merkez teşkilatı",
+   "kadrolar": [
+    {
+     "adet": 30,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 70,
+     "unvan": "Uzman Yardımcısı"
+    }
+   ],
+   "kaynak": "kamuilanradari.com",
+   "kurum": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+   "toplam": 30,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=88db3d6e-8827-4688-aa8d-332879fe9549",
+   "id": "cevre-uzman-yrd"
+  },
+  {
+   "baslangic": "2026-12-21",
+   "baslik": "4/B sözleşmeli personel alımı (2)",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2026-12-31",
+   "eklenme": "2026-12-21T06:00:00.000Z",
+   "il": "İstanbul, Ankara",
+   "kadrolar": [
+    {
+     "adet": 4,
+     "bilgi": [
+      "Kadın ve erkek adaylar başvurabilir",
+      "Yalnız bir pozisyon ve bir il seçilebilir"
+     ],
+     "bolumler": [],
+     "destek": true,
+     "egitim": "lise",
+     "kpss": 60,
+     "tur": "P94",
+     "unvan": "Destek Personeli (Temizlik), İstanbul"
+    },
+    {
+     "adet": 1,
+     "bolumler": [
+      "Tarım alanı"
+     ],
+     "destek": true,
+     "egitim": "lise",
+     "kpss": 60,
+     "tur": "P94",
+     "unvan": "Destek Personeli (Bahçıvan), İstanbul"
+    },
+    {
+     "adet": 3,
+     "bolumler": [
+      "Aşçılık",
+      "Gastronomi",
+      "Mutfak Yönetimi"
+     ],
+     "destek": true,
+     "egitim": "onlisans",
+     "kpss": 60,
+     "tur": "P93",
+     "unvan": "Destek Personeli (Aşçı), Ankara 2, İstanbul 1"
+    },
+    {
+     "adet": 4,
+     "bilgi": [
+      "Puan sıralamasına göre giriş sınavına çağrılıyor"
+     ],
+     "bolumler": [],
+     "cinsiyet": "erkek",
+     "egitim": "onlisans",
+     "kpss": 60,
+     "sart": [
+      "Süresi dolmamış, silahlı ibareli özel güvenlik kimlik kartı var mı?"
+     ],
+     "tur": "P93",
+     "unvan": "Koruma ve Güvenlik Görevlisi (Erkek), İstanbul"
+    },
+    {
+     "adet": 1,
+     "bolumler": [],
+     "cinsiyet": "kadin",
+     "egitim": "onlisans",
+     "kpss": 60,
+     "tur": "P93",
+     "unvan": "Koruma ve Güvenlik Görevlisi (Kadın), İstanbul"
+    },
+    {
+     "adet": 1,
+     "bolumler": [
+      "İnşaat"
+     ],
+     "egitim": "onlisans",
+     "kpss": 60,
+     "tur": "P93",
+     "unvan": "Tekniker (İnşaat)"
+    },
+    {
+     "adet": 1,
+     "bolumler": [
+      "Ahşap"
+     ],
+     "egitim": "lise",
+     "kpss": 60,
+     "tur": "P94",
+     "unvan": "Teknisyen (Ahşap)"
+    },
+    {
+     "adet": 2,
+     "bolumler": [
+      "Metal"
+     ],
+     "egitim": "lise",
+     "kpss": 60,
+     "tur": "P94",
+     "unvan": "Teknisyen (Metal)"
+    },
+    {
+     "adet": 2,
+     "bolumler": [
+      "Elektrik"
+     ],
+     "egitim": "lise",
+     "kpss": 60,
+     "tur": "P94",
+     "unvan": "Teknisyen (Elektrik)"
+    },
+    {
+     "adet": 3,
+     "bolumler": [
+      "İnşaat"
+     ],
+     "egitim": "lise",
+     "kpss": 60,
+     "tur": "P94",
+     "unvan": "Teknisyen (İnşaat)"
+    },
+    {
+     "adet": 4,
+     "bolumler": [
+      "Tesisat"
+     ],
+     "egitim": "lise",
+     "kpss": 60,
+     "tur": "P94",
+     "unvan": "Teknisyen (Tesisat)"
+    },
+    {
+     "adet": 2,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 70,
+     "tur": "P3",
+     "unvan": "Arşiv Uzmanı"
+    },
+    {
+     "adet": 2,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 70,
+     "tur": "P3",
+     "unvan": "Büro Personeli"
+    }
+   ],
+   "kaynak": "https://www.ilan.gov.tr/ilan/2332189",
+   "kurum": "Devlet Arşivleri Başkanlığı",
+   "saat": "23:59",
+   "sonuc": {
+    "durum": "bekleniyor"
+   },
+   "toplam": 30,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e9394a26-0d25-46ec-8d9f-7ac072c1e6e0",
+   "id": "devlet-arsivleri-4b-2"
+  },
+  {
+   "baslangic": "2026-08-11",
+   "baslik": "Tekniker ve teknisyen alımı",
+   "basvuru": "KariyerİBB",
+   "bitis": "2026-12-31",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "İstanbul",
+   "kadrolar": [
+    {
+     "bolumler": null,
+     "egitim": "lise",
+     "kpss": 0,
+     "kpssYok": true,
+     "sart": [
+      "Aranan teknik bölüm resmî ilanda"
+     ],
+     "unvan": "Teknisyen"
+    },
+    {
+     "bolumler": null,
+     "egitim": "onlisans",
+     "kpss": 0,
+     "kpssYok": true,
+     "sart": [
+      "Aranan teknik bölüm resmî ilanda"
+     ],
+     "unvan": "Tekniker"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "İBB iştirakleri (KariyerİBB)",
+   "sonuc": {
+    "durum": "bekleniyor"
+   },
+   "url": "https://kpss.digital/kadro-bulucu/ilan/istanbul-buyuksehir-belediyesi-istirakleri-tekniker-teknisyen-alimi-20260811/",
+   "id": "ibb-istirak-tekniker-teknisyen"
+  },
+  {
+   "baslangic": "2026-10-23",
+   "baslik": "Abonelik hizmetleri ustası alımı",
+   "basvuru": "Resmî ilanda",
+   "bitis": "2026-12-31",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "İstanbul",
+   "kadrolar": [
+    {
+     "bolumler": null,
+     "egitim": "lise",
+     "kpss": 0,
+     "kpssYok": true,
+     "sart": [
+      "Bölüm, belge ve deneyim şartı resmî ilanda"
+     ],
+     "unvan": "Abonelik Hizmetleri Ustası"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "İSPER A.Ş. (İBB iştiraki)",
+   "sonuc": {
+    "durum": "bekleniyor"
+   },
+   "url": "https://kpss.digital/kadro-bulucu/ilan/isper-a-s-ibb-istiraki-abonelik-hizmetleri-ustasi-alimi-20261023/",
+   "id": "isper-abonelik-ustasi"
+  },
+  {
+   "baslik": "Eğitmen alımları (ön lisansa açık alanlar)",
+   "basvuru": "Resmî ilanda",
+   "bitis": "2026-12-31",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "İstanbul",
+   "kadrolar": [
+    {
+     "bolumler": null,
+     "egitim": "onlisans",
+     "kpss": 0,
+     "kpssYok": true,
+     "sart": [
+      "Kabul edilen bölümler, belge ve deneyim şartı resmî ilanda"
+     ],
+     "unvan": "Eğitmen (Sağlık, Hasta ve Yaşlı Hizmetleri)"
+    },
+    {
+     "bilgi": [
+      "Her alanın ilanı ayrı"
+     ],
+     "bolumler": null,
+     "egitim": "onlisans",
+     "kpss": 0,
+     "kpssYok": true,
+     "sart": [
+      "Kabul edilen bölümler, belge ve deneyim şartı resmî ilanda"
+     ],
+     "unvan": "Eğitmen (Bilişim, İnşaat ve Harita, Makine, Ziraat)"
+    }
+   ],
+   "kaynak": "https://kpss.digital/kadro-bulucu/belediye-personel-alimi/",
+   "kurum": "İSPER A.Ş. (İBB iştiraki)",
+   "sonuc": {
+    "durum": "bekleniyor"
+   },
+   "url": "https://kpss.digital/kadro-bulucu/ilan/isper-a-s-ibb-istiraki-saglik-hasta-ve-yasli-hizmetleri-alaninda-egitmen-alimi-20260521/",
+   "id": "isper-egitmen"
+  },
+  {
+   "baslangic": "2026-05-15",
+   "baslik": "Otobüs şoförü alımı",
+   "basvuru": "Resmî ilanda",
+   "bitis": "2026-12-31",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "İstanbul",
+   "kadrolar": [
+    {
+     "bilgi": [
+      "İlköğretimden lisansa kadar tüm mezunlara açık görünüyor"
+     ],
+     "bolumler": null,
+     "egitim": null,
+     "kpss": 0,
+     "kpssYok": true,
+     "sart": [
+      "İstenen ehliyet sınıfı, mesleki belge ve yaş şartı resmî ilanda"
+     ],
+     "unvan": "Otobüs Şoförü"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "İSPER A.Ş. (İBB iştiraki)",
+   "sonuc": {
+    "durum": "bekleniyor"
+   },
+   "url": "https://kpss.digital/kadro-bulucu/ilan/isper-a-s-ibb-istiraki-otobus-soforu-alimi-20260515/",
+   "id": "isper-otobus-soforu"
+  },
+  {
+   "baslangic": "2026-08-03",
+   "baslik": "Tren sürücüsü alımı",
+   "basvuru": "Resmî ilanda",
+   "bitis": "2026-12-31",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "İstanbul",
+   "kadrolar": [
+    {
+     "bilgi": [
+      "Lise ve üstü tüm mezunlar için açık görünüyor"
+     ],
+     "bolumler": null,
+     "egitim": "lise",
+     "kpss": 0,
+     "kpssYok": true,
+     "sart": [
+      "Bölüm, yaş ve ehliyet şartı resmî ilanda"
+     ],
+     "unvan": "Tren Sürücüsü"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "Metro İstanbul A.Ş. (İBB iştiraki)",
+   "sonuc": {
+    "durum": "bekleniyor"
+   },
+   "url": "https://kpss.digital/kadro-bulucu/ilan/metro-istanbul-a-s-ibb-istiraki-tren-surucusu-alimi-20260803/",
+   "id": "metro-istanbul-tren-surucusu"
+  },
+  {
+   "baslangic": "2026-12-21",
+   "baslik": "Personel alımı giriş sınavı",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2026-12-31",
+   "il": "Ankara",
+   "kadrolar": [
+    {
+     "adet": 7,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 80,
+     "tur": "P3",
+     "unvan": "Veri Hazırlama ve Kontrol İşletmeni"
+    }
+   ],
+   "kaynak": "kamuilanradari.com",
+   "kurum": "Nükleer Düzenleme Kurumu",
+   "toplam": 7,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=378b8c4b-4957-4880-98fb-008725c4f164",
+   "id": "nukleer-duzenleme"
+  },
+  {
+   "baslik": "Müfettiş yardımcılığı giriş sınavı",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2026-12-31",
+   "il": "Merkez teşkilatı",
+   "kadrolar": [
+    {
+     "adet": 35,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 80,
+     "unvan": "Müfettiş Yardımcısı"
+    }
+   ],
+   "kaynak": "kamuilanradari.com",
+   "kurum": "Sağlık Bakanlığı Teftiş Kurulu",
+   "toplam": 35,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
+   "id": "saglik-mufettis-yrd"
+  },
+  {
+   "baslangic": "2026-03-23",
+   "baslik": "Kaptan alımı",
+   "basvuru": "Resmî ilanda",
+   "bitis": "2026-12-31",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "İstanbul",
+   "kadrolar": [
+    {
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 0,
+     "kpssYok": true,
+     "unvan": "Kaptan"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "İstanbul Şehir Hatları A.Ş. (İBB iştiraki)",
+   "url": "https://kpss.digital/kadro-bulucu/ilan/istanbul-sehir-hatlari-a-s-ibb-istiraki-kaptan-alimi-20260323/",
+   "id": "sehir-hatlari-kaptan"
+  },
+  {
+   "baslik": "Tarım ve orman uzman yardımcılığı yarışma sınavı",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2026-12-31",
+   "il": "Merkez teşkilatı",
+   "kadrolar": [
+    {
+     "adet": 24,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 70,
+     "unvan": "Uzman Yardımcısı"
+    }
+   ],
+   "kaynak": "kamuilanradari.com",
+   "kurum": "Tarım ve Orman Bakanlığı",
+   "toplam": 24,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=0c36199b-a675-4ed5-b418-7df9decea6fa",
+   "id": "tarim-uzman-yrd"
+  },
+  {
+   "baslik": "96 daimi işçi alımı",
+   "basvuru": "İŞKUR",
+   "bitis": "2027-01-01",
+   "eklenme": "2026-12-28T06:00:00.000Z",
+   "kadrolar": [
+    {
+     "adet": 24,
+     "bolumler": [
+      "Gemici yeterlik belgesi ve 3 yıl deniz hizmeti"
+     ],
+     "egitim": "lise",
+     "kpss": null,
+     "unvan": "Gemici"
+    },
+    {
+     "adet": 24,
+     "bolumler": [
+      "Yağcı yeterlik belgesi ve 3 yıl deniz hizmeti"
+     ],
+     "egitim": "lise",
+     "kpss": null,
+     "unvan": "Yağcı"
+    },
+    {
+     "adet": 48,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": null,
+     "tur": "P3",
+     "unvan": "İkinci kaptan ve ikinci mühendis"
+    }
+   ],
+   "kaynak": "memurlar.net",
+   "kurum": "Kıyı Emniyeti Genel Müdürlüğü",
+   "toplam": 96,
+   "url": "https://www.memurlar.net/ilan/87393/kiyi-emniyeti-genel-mudurlugu-96-daimi-isci-alacak.html",
+   "uyari": "memurlar.net son gün için 1 Ocak yazıyor. kamuilanradari.com'da kurum adı görünmeyen 96 kişilik bir ilanda 4 Ocak yazıyor, aynı ilan olabilir. 1 Ocak'ı esas al.",
+   "id": "kiyi-emniyeti-96-isci"
+  },
+  {
+   "baslangic": "2026-12-21",
+   "baslik": "Sınavsız 3 sözleşmeli personel alımı",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-04",
+   "il": "Ankara, İstanbul, Kayseri",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bolumler": [],
+     "cinsiyet": "erkek",
+     "destek": true,
+     "egitim": "lise",
+     "enErkenDogum": "1992-01-05",
+     "kpss": 60,
+     "sart": [
+      "İş deneyimi SGK dökümüyle belgelenebiliyor mu?",
+      "Üniversitede örgün öğrenci olmamak",
+      "7/24 vardiyalı çalışabilmek"
+     ],
+     "tur": "P94",
+     "unvan": "Temizlik Görevlisi (Erkek)"
+    },
+    {
+     "adet": 1,
+     "bolumler": [],
+     "cinsiyet": "erkek",
+     "egitim": "lise",
+     "ehliyet": "B",
+     "enErkenDogum": "1992-01-05",
+     "kpss": 60,
+     "sart": [
+      "İstenen ehliyet sınıfı resmî ilanda",
+      "Şoförlük deneyimi SGK dökümüyle belgelenmeli"
+     ],
+     "tur": "P94",
+     "unvan": "Şoför (Erkek)"
+    },
+    {
+     "adet": 1,
+     "bolumler": null,
+     "cinsiyet": "kadin",
+     "egitim": "onlisans",
+     "kpss": 60,
+     "tur": "P93",
+     "unvan": "Koruma ve Güvenlik Görevlisi (Kadın)"
+    }
+   ],
+   "kaynak": "https://www.memurlar.net/ilan/87303",
+   "kurum": "Devlet Tiyatroları Genel Müdürlüğü",
+   "saat": "18:00",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "not": "Yazılı veya sözlü sınav yok, KPSS puan sırasıyla yerleştiriliyor."
+   },
+   "toplam": 3,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327",
+   "id": "devlet-tiyatrolari-4b"
+  },
+  {
+   "baslik": "Sözleşmeli bilişim personeli alımı",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-04",
+   "il": "Merkez teşkilatı",
+   "kadrolar": [
+    {
+     "adet": 9,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": null,
+     "tur": "P3",
+     "unvan": "Bilişim Personeli"
+    }
+   ],
+   "kaynak": "kamuilanradari.com",
+   "kurum": "Sağlık Bakanlığı Sağlık Bilgi Sistemleri",
+   "saat": "15:00",
+   "toplam": 9,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=cf61ced7-43f8-45d4-ba72-ba73e2a2327e",
+   "id": "saglik-bilisim"
+  },
+  {
+   "baslangic": "2026-12-31",
+   "baslik": "171 makinist (işçi) alımı",
+   "basvuru": "İŞKUR",
+   "bitis": "2027-01-04",
+   "eklenme": "2026-12-31T06:04:00.000Z",
+   "kadrolar": [
+    {
+     "adet": 171,
+     "bilgi": [
+      "Yalnız bir İŞKUR ilanına başvurulabilir",
+      "Sözlü sınavda en az 60 puan gerekiyor"
+     ],
+     "bolumler": null,
+     "egitim": null,
+     "kpss": null,
+     "sart": [
+      "MYK Tren Makinisti (Seviye 4) belgesi",
+      "Öğrenim, bölüm ve il şartı İŞKUR ilanında",
+      "KPSS sonuç belgesi isteniyor",
+      "Tren makinisti olarak çalışır ibareli sağlık kurulu raporu"
+     ],
+     "unvan": "Makinist (işçi)"
+    }
+   ],
+   "kaynak": "memurlar.net",
+   "kurum": "TCDD Taşımacılık A.Ş.",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "not": "Belge teslimi ve sözlü sınav tarihleri şirketin sitesinde duyurulacak, ayrıca tebligat yapılmayacak.",
+    "url": "https://www.tcddtasimacilik.gov.tr"
+   },
+   "toplam": 171,
+   "url": "https://www.memurlar.net/ilan/87468/tcdd-tasimacilik-as-171-makinist-isci-alim-ilani.html",
+   "id": "tcdd-tasimacilik-171-makinist"
+  },
+  {
+   "baslangic": "2026-12-31",
+   "baslik": "51 eski hükümlü daimi işçi alımı",
+   "basvuru": "İŞKUR",
+   "bitis": "2027-01-04",
+   "eklenme": "2026-12-31T06:04:00.000Z",
+   "kadrolar": [
+    {
+     "adet": 51,
+     "bilgi": [
+      "Yalnız bir İŞKUR ilanına başvurulabilir",
+      "Sözlü sınavda en az 60 puan gerekiyor"
+     ],
+     "bolumler": null,
+     "cinsiyet": "erkek",
+     "egitim": null,
+     "kpss": null,
+     "sart": [
+      "Eski hükümlü belgesi ve gerekçeli mahkeme kararı (kadro yalnız eski hükümlüler için)",
+      "18-50 yaş arası olmak",
+      "Öğrenim, bölüm ve il şartı İŞKUR ilanında",
+      "KPSS puanı isteniyor"
+     ],
+     "unvan": "Daimi işçi (yalnız eski hükümlü)"
+    }
+   ],
+   "kaynak": "memurlar.net",
+   "kurum": "TCDD Taşımacılık A.Ş.",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "not": "Belge teslimi ve sözlü sınav tarihleri şirketin sitesinde duyurulacak.",
+    "url": "https://www.tcddtasimacilik.gov.tr"
+   },
+   "toplam": 51,
+   "url": "https://www.memurlar.net/ilan/87469/tcdd-tasimacilik-as-51-eski-hukumlu-daimi-isci-alim-ilani.html",
+   "id": "tcdd-tasimacilik-51-eski-hukumlu"
+  },
+  {
+   "baslik": "4 koruma ve güvenlik görevlisi alımı (2026/2)",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-04",
+   "il": "Trabzon",
+   "kadrolar": [
+    {
+     "adet": 4,
+     "bolumler": [],
+     "cinsiyet": "erkek",
+     "egitim": "onlisans",
+     "kpss": 70,
+     "sart": [
+      "Geçerli özel güvenlik görevlisi kimlik kartı var mı?",
+      "İlk başvuru gününde 30 yaşını doldurmamış olmak"
+     ],
+     "tur": "P93",
+     "unvan": "Koruma ve Güvenlik Görevlisi (Erkek)"
+    }
+   ],
+   "kaynak": "https://kadrobul.com/ilan/2648",
+   "kurum": "Trabzon Üniversitesi",
+   "saat": "13:00",
+   "sonuc": {
+    "durum": "bekleniyor"
+   },
+   "toplam": 4,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b68c185-3965-4745-8d95-c855af9ef0ca",
+   "id": "trabzon-uni-2026-2"
+  },
+  {
+   "baslangic": "2026-12-28",
+   "baslik": "259 sürekli işçi alımı",
+   "basvuru": "İŞKUR",
+   "bitis": "2027-01-04",
+   "eklenme": "2026-12-28T06:00:00.000Z",
+   "il": "14 ilde 14 şeker, 2 makine fabrikası",
+   "kadrolar": [
+    {
+     "adet": 209,
+     "bilgi": [
+      "Kontenjanlar: Ereğli 26, Erciş 25, Susurluk 24, Ağrı 22, Ilgın 22, Malatya 20, Kastamonu 18, Elazığ 17, Eskişehir 17, Kars 17, Ankara 15, Yozgat 15, Burdur 8, Uşak 4 (engelli ve eski hükümlü kadroları dahil)"
+     ],
+     "bolumler": null,
+     "egitim": null,
+     "kpss": 0,
+     "kpssYok": true,
+     "sart": [
+      "Meslek, belge ve ikamet şartı her fabrikanın İŞKUR ilanında ayrı yazıyor"
+     ],
+     "unvan": "Sürekli işçi"
+    }
+   ],
+   "kaynak": "https://www.gidabulteni.com/gundem/turkseker-14-ilde-259-surekli-isci-alacak-basvuru-sartlari-belli-oldu/4834",
+   "kurum": "Türkiye Şeker Fabrikaları (Türkşeker)",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "not": "Kura yeri ve aday listeleri Türkşeker'in sitesinden duyurulacak."
+   },
+   "takvim": [
+    {
+     "ad": "Belge teslimi",
+     "bitis": "2027-01-22",
+     "tarih": "2027-01-18"
+    },
+    {
+     "ad": "Kura (başvuru, açık işin 4 katını aşarsa)",
+     "tarih": "2027-02-25"
+    }
+   ],
+   "toplam": 259,
+   "url": "https://memurlar.net/ilan/87397/turkiye-seker-fabrikalari-as-259-surekli-isci-alacak.html",
+   "id": "turkseker-259-isci"
+  },
+  {
+   "baslangic": "2026-12-21",
+   "baslik": "4 memur alımı",
+   "basvuru": "Belediye",
+   "bitis": "2027-01-05",
+   "il": "Antalya",
+   "kadrolar": [
+    {
+     "adet": 4,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 60,
+     "tur": "P3",
+     "unvan": "Memur"
+    }
+   ],
+   "kaynak": "kamuilanradari.com",
+   "kurum": "Gündoğmuş Belediyesi",
+   "saat": "17:30",
+   "takvim": [
+    {
+     "ad": "Sözlü sınav, 10.00",
+     "tarih": "2027-01-21"
+    }
+   ],
+   "toplam": 4,
+   "url": "https://kamuilanradari.com/ilanlar/yerel-1e46a20dd180faf100ed",
+   "id": "gundogmus-memur"
+  },
+  {
+   "baslik": "2 koruma ve güvenlik görevlisi alımı",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-06",
+   "il": "Balıkesir",
+   "kadrolar": [
+    {
+     "adet": 2,
+     "bolumler": [],
+     "egitim": "onlisans",
+     "kpss": 60,
+     "sart": [
+      "Geçerli özel güvenlik kimlik kartı var mı? (silahlı veya silahsız)"
+     ],
+     "tur": "P93",
+     "unvan": "Koruma ve Güvenlik Görevlisi (hastane)"
+    }
+   ],
+   "kaynak": "https://www.memurlar.net/ilan/87321",
+   "kurum": "Balıkesir Üniversitesi",
+   "saat": "13:00",
+   "sonuc": {
+    "durum": "bekleniyor"
+   },
+   "toplam": 2,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=77de54d9-3a42-4d02-95f7-5d843fba5a11",
+   "id": "balikesir-uni"
+  },
+  {
+   "baslangic": "2026-12-30",
+   "baslik": "82 personel alımı",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-06",
+   "eklenme": "2026-12-27T06:00:00.000Z",
+   "il": "Havalimanları",
+   "kadrolar": [
+    {
+     "adet": 52,
+     "bolumler": [
+      "İtfaiyecilik ve Yangın Güvenliği",
+      "Sivil Savunma ve İtfaiyecilik"
+     ],
+     "egitim": "onlisans",
+     "ehliyet": "C",
+     "enErkenDogum": "1997-01-07",
+     "kpss": 70,
+     "tur": "P93",
+     "unvan": "ARFF Memuru (kurtarma ve yangın)"
+    },
+    {
+     "adet": 30,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 70,
+     "tur": "P3",
+     "unvan": "Hava Trafik Kontrolörü (asistan ve stajyer)"
+    }
+   ],
+   "kaynak": "https://www.dogugazetesi.com/dhmi-82-sozlesmeli-personel-alacak",
+   "kurum": "Devlet Hava Meydanları İşletmesi (DHMİ)",
+   "saat": "17:00",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "not": "ARFF adayları yazılı ve uygulamalı sınava giriyor."
+   },
+   "toplam": 82,
+   "url": "https://kariyerkapisi.gov.tr/isealim",
+   "id": "dhmi-82-memur"
+  },
+  {
+   "baslangic": "2026-12-24",
+   "baslik": "13 sözleşmeli personel alımı",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-07",
+   "eklenme": "2026-12-24T06:00:00.000Z",
+   "il": "Ankara",
+   "kadrolar": [
+    {
+     "adet": 6,
+     "bilgi": [
+      "Temizlik, bahçe bakımı, yük taşıma ve servis işleri, gerektiğinde vardiya"
+     ],
+     "bolumler": [],
+     "cinsiyet": "erkek",
+     "destek": true,
+     "egitim": "lise",
+     "kpss": 60,
+     "sart": [
+      "Temizlik alanında en az 1 yıl deneyim (SGK dökümü)",
+      "Üniversitede aktif veya pasif öğrenci kaydı olmamak"
+     ],
+     "tur": "P94",
+     "unvan": "Destek Personeli DP01 (Erkek)"
+    },
+    {
+     "adet": 2,
+     "bolumler": [],
+     "cinsiyet": "kadin",
+     "destek": true,
+     "egitim": "lise",
+     "kpss": 60,
+     "tur": "P94",
+     "unvan": "Destek Personeli DP02 (Kadın)"
+    },
+    {
+     "adet": 3,
+     "bolumler": null,
+     "egitim": "onlisans",
+     "kpss": 60,
+     "sart": [
+      "Yalnız ilanda sayılan ön lisans bölümleri başvurabiliyor, İlk ve Acil Yardım listede mi?"
+     ],
+     "tur": "P93",
+     "unvan": "Büro Personeli BP01"
+    },
+    {
+     "adet": 2,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 60,
+     "tur": "P3",
+     "unvan": "Büro Personeli BP02"
+    }
+   ],
+   "kaynak": "https://www.memurlar.net/haber/1188241",
+   "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
+   "saat": "13:00",
+   "sonuc": {
+    "durum": "bekleniyor"
+   },
+   "toplam": 13,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=2f71ddf4-5d58-4620-8349-564d96047364",
+   "id": "ahbv-uni-4b"
+  },
+  {
+   "basSaat": "11:00",
+   "baslangic": "2026-12-30",
+   "baslik": "KPSS-2026/3 ile 29.061 sözleşmeli personel alımı",
+   "basvuru": "ÖSYM AİS",
+   "bitis": "2027-01-07",
+   "eklenme": "2026-12-29T09:00:00.000Z",
+   "il": "Türkiye geneli",
+   "kadrolar": [
+    {
+     "adet": 1791,
+     "bilgi": [
+      "Tercih ücreti 170 TL, son ödeme 8 Ocak 2027",
+      "Nitelik kodu 3005"
+     ],
+     "bolumler": [
+      "İlk ve Acil Yardım",
+      "Paramedik",
+      "Ambulans ve Acil Bakım"
+     ],
+     "egitim": "onlisans",
+     "kpss": 0,
+     "tur": "P93",
+     "unvan": "Sağlık Teknikeri (İlk ve Acil Yardım)"
+    },
+    {
+     "adet": 315,
+     "bolumler": [
+      "Acil tıp teknisyenliği (sağlık lisesi)"
+     ],
+     "egitim": "lise",
+     "kpss": 0,
+     "tur": "P94",
+     "unvan": "Sağlık Teknisyeni (İlk ve Acil Yardım)"
+    },
+    {
+     "adet": 7791,
+     "bolumler": [
+      "Tıbbi sekreterlik",
+      "Röntgen",
+      "diğer sağlık teknikerliği dalları"
+     ],
+     "egitim": "onlisans",
+     "kpss": 0,
+     "tur": "P93",
+     "unvan": "Diğer ön lisans sağlık branşları"
+    },
+    {
+     "adet": 2307,
+     "bolumler": [
+      "Sağlık meslek lisesi dalları"
+     ],
+     "egitim": "lise",
+     "kpss": 0,
+     "tur": "P94",
+     "unvan": "Diğer lise sağlık branşları"
+    },
+    {
+     "adet": 16857,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 0,
+     "tur": "P3",
+     "unvan": "Hemşire, ebe ve diğer lisans branşları"
+    }
+   ],
+   "kaynak": "https://www.egitim.net.tr/sinav/saglik-bakanligi-29061-personel-alimi-kpss-2026-3-tercih-kilavuzu-19042h",
+   "kurum": "Sağlık Bakanlığı",
+   "saat": "23:59",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "not": "Sonucu ÖSYM duyuracak. Önceki alımda (KPSS-2025/5) tercihler 6 Ekim'de bitmiş, sonuç 14 Ekim'de açıklanmıştı.",
+    "url": "https://www.osym.gov.tr"
+   },
+   "takvim": [
+    {
+     "ad": "Tercih ücreti için son ödeme",
+     "tarih": "2027-01-08"
+    }
+   ],
+   "toplam": 29061,
+   "url": "https://ais.osym.gov.tr",
+   "id": "saglik-bakanligi-kpss-2026-3"
+  },
+  {
+   "baslangic": "2026-12-24",
+   "baslik": "1 büro personeli alımı (2026-2)",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-07",
+   "il": "Samsun",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bolumler": [
+      "Büro Yönetimi ve Yönetici Asistanlığı"
+     ],
+     "egitim": "onlisans",
+     "enErkenDogum": "1997-01-08",
+     "kpss": 60,
+     "tur": "P93",
+     "unvan": "Büro Personeli"
+    }
+   ],
+   "kaynak": "https://www.ekonomim.com/gundem/bakanlik-ve-universiteler-69-personel-alacak-iste-basvuru-sartlari-s1-haberi-939479",
+   "kurum": "Samsun Üniversitesi",
+   "saat": "17:00",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "tarih": "2027-01-11"
+   },
+   "toplam": 1,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=00fb26ce-7d8c-49e6-8e0a-27d8e524066d",
+   "id": "samsun-uni-2026-2"
+  },
+  {
+   "baslik": "1 sözleşmeli mühendis alımı",
+   "basvuru": "Belediye",
+   "bitis": "2027-01-08",
+   "il": "Karaman",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 75,
+     "tur": "P3",
+     "unvan": "Mühendis"
+    }
+   ],
+   "kaynak": "kamuilanradari.com",
+   "kurum": "Başyayla Belediyesi",
+   "toplam": 1,
+   "url": "https://yerelyonetimler.csb.gov.tr/karaman-ili-basyayla-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani-duyuru-479360",
+   "id": "basyayla-muhendis"
+  },
+  {
+   "baslangic": "2026-12-28",
+   "baslik": "90 zabıta memuru alımı",
+   "basvuru": "Belediye",
+   "bitis": "2027-01-08",
+   "il": "Bursa",
+   "kadrolar": [
+    {
+     "adet": 45,
+     "bolumler": [],
+     "cinsiyet": "erkek",
+     "egitim": "onlisans",
+     "ehliyet": "B",
+     "enErkenDogum": "1997-01-24",
+     "kpss": 70,
+     "sart": [
+      "Boy en az 1,67 m",
+      "Boyun 1 metreyi aşan kısmı ile kilo farkı en çok 10 kg"
+     ],
+     "tur": "P93",
+     "unvan": "Zabıta Memuru (Erkek, ön lisans)"
+    },
+    {
+     "adet": 45,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 70,
+     "tur": "P3",
+     "unvan": "Zabıta Memuru (lisans)"
+    }
+   ],
+   "kaynak": "https://www.kamu3.com/bursa-buyuksehir-belediyesi-90-zabita-memuru-alacak/1400942",
+   "kurum": "Bursa Büyükşehir Belediyesi",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "not": "Listeler belediyenin resmî sitesinde yayımlanacak."
+   },
+   "takvim": [
+    {
+     "ad": "Sınava girecekler ilan edilir",
+     "tarih": "2027-01-20"
+    },
+    {
+     "ad": "Yazılı sınav, 14.00",
+     "tarih": "2027-01-23"
+    },
+    {
+     "ad": "Uygulamalı sınav, 09.00",
+     "tarih": "2027-01-25"
+    }
+   ],
+   "toplam": 90,
+   "url": "https://www.kamu3.com/bursa-buyuksehir-belediyesi-90-zabita-memuru-alacak/1400942",
+   "uyari": "Kaynaklar başvuru tarihinde çelişiyor: bazıları 28 Aralık-3 Ocak çevrim içi, bazıları 4-8 Ocak yazıyor. İki aşamalı olabilir, 3 Ocak'tan önce belediyenin sitesinden doğrula.",
+   "id": "bursa-bsb-zabita"
+  },
+  {
+   "basSaat": "08:30",
+   "baslangic": "2027-01-06",
+   "baslik": "1 zabıta memuru alımı",
+   "basvuru": "Şahsen, belediye",
+   "bitis": "2027-01-08",
+   "eklenme": "2026-12-03T06:00:00.000Z",
+   "il": "Bolu",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bolumler": [
+      "Halkla İlişkiler",
+      "Kimya Teknolojisi"
+     ],
+     "egitim": "lise",
+     "ehliyet": "B",
+     "enErkenDogum": "1997-01-16",
+     "kpss": 70,
+     "sart": [
+      "Erkeklerde boy en az 1,67 m"
+     ],
+     "tur": "P94",
+     "unvan": "Zabıta Memuru"
+    }
+   ],
+   "kaynak": "https://www.ilan.gov.tr/ilan/2316160",
+   "kurum": "Gerede Belediyesi",
+   "saat": "17:30",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "url": "https://www.gerede.bel.tr"
+   },
+   "takvim": [
+    {
+     "ad": "Sınava girecekler ilan edilir",
+     "tarih": "2027-01-11"
+    },
+    {
+     "ad": "Sözlü ve uygulamalı sınav, 09.30",
+     "tarih": "2027-01-15"
+    }
+   ],
+   "toplam": 1,
+   "url": "https://www.ilan.gov.tr/ilan/2316160/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gerede-belediye-baskanligi-zabita-memuru-alim-ilani",
+   "id": "gerede-zabita"
+  },
+  {
+   "baslangic": "2026-12-25",
+   "baslik": "7 sözleşmeli personel alımı",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-08",
+   "eklenme": "2026-12-25T06:00:00.000Z",
+   "il": "Ankara, İstanbul",
+   "kadrolar": [
+    {
+     "adet": 3,
+     "bolumler": [],
+     "cinsiyet": "erkek",
+     "destek": true,
+     "egitim": "lise",
+     "kpss": 60,
+     "sart": [
+      "Temizlik görevini yapmaya engel sağlık durumu olmamak"
+     ],
+     "tur": "P94",
+     "unvan": "Destek Personeli (Temizlik, Erkek)"
+    },
+    {
+     "bolumler": [],
+     "egitim": "lise",
+     "ehliyet": "B",
+     "kpss": 60,
+     "sart": [
+      "İstenen ehliyet sınıfı ve deneyim resmî ilanda"
+     ],
+     "tur": "P94",
+     "unvan": "Şoför"
+    },
+    {
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 70,
+     "tur": "P3",
+     "unvan": "Büro personeli ve kimya mühendisi"
+    }
+   ],
+   "kaynak": "https://www.sabah.com.tr/memurlar/sozlesmeli-personel/2026/12/25/kultur-ve-turizm-bakanligi-7-sozlesmeli-personel-alacak",
+   "kurum": "Kültür ve Turizm Bakanlığı Döner Sermaye (DÖSİMM)",
+   "saat": "18:00",
+   "sonuc": {
+    "durum": "bekleniyor"
+   },
+   "toplam": 7,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=1606f1a2-d08b-4b51-8414-052dd4924818",
+   "id": "kultur-doner-sermaye"
+  },
+  {
+   "baslik": "Stajyer muhasebat kontrolörlüğü giriş sınavı",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-08",
+   "il": "Ankara",
+   "kadrolar": [
+    {
+     "adet": 10,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 80,
+     "tur": "P48",
+     "unvan": "Stajyer Muhasebat Kontrolörü"
+    }
+   ],
+   "kaynak": "kamuilanradari.com",
+   "kurum": "Hazine ve Maliye Bakanlığı",
+   "saat": "23:59",
+   "toplam": 10,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=28d3c018-8533-4786-914c-4566328ad160",
+   "id": "muhasebat-kontroloru"
+  },
+  {
+   "baslangic": "2026-12-08",
+   "baslik": "3 müfettiş yardımcısı alımı",
+   "basvuru": "Resmî ilanda",
+   "bitis": "2027-01-08",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Ankara",
+   "kadrolar": [
+    {
+     "adet": 3,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 70,
+     "tur": "P48",
+     "unvan": "Müfettiş Yardımcısı"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "TCDD İşletmesi Genel Müdürlüğü",
+   "toplam": 3,
+   "url": "https://kpss.digital/kadro-bulucu/ilan/t-c-devlet-demiryollari-isletmesi-genel-3-mufettis-yardimcisi-alimi-20261208/",
+   "id": "tcdd-mufettis-yrd"
+  },
+  {
+   "baslangic": "2026-12-25",
+   "baslik": "1 uzman ve 1 destek personeli alımı",
+   "basvuru": "Resmî ilanda",
+   "bitis": "2027-01-11",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Ankara",
+   "kadrolar": [
+    {
+     "adet": 2,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 70,
+     "sart": [
+      "Dil puanı en az 70"
+     ],
+     "tur": "P3",
+     "unvan": "Uzman ve Destek Personeli"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "Ankara Kalkınma Ajansı",
+   "toplam": 2,
+   "url": "https://kpss.digital/kadro-bulucu/ilan/ankara-kalkinma-ajansi-2-surekli-isci-alimi-20261225/",
+   "id": "ankara-kalkinma-ajansi"
+  },
+  {
+   "baslik": "1 sözleşmeli canlı model alımı",
+   "basvuru": "Şahsen, Güzel Sanatlar Fakültesi",
+   "bitis": "2027-01-11",
+   "eklenme": "2026-12-28T06:00:00.000Z",
+   "il": "Hakkari",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bilgi": [
+      "Seçim sözlü sınavla, posta ile başvuru yok"
+     ],
+     "bolumler": [],
+     "egitim": "lise",
+     "kpss": 0,
+     "kpssYok": true,
+     "sart": [
+      "Uzun süre hareketsiz durmaya uygun sağlık durumu"
+     ],
+     "unvan": "Canlı Model"
+    }
+   ],
+   "kaynak": "memurlar.net",
+   "kurum": "Hakkari Üniversitesi",
+   "toplam": 1,
+   "url": "https://www.memurlar.net/ilan/87387/hakkari-universitesi-1-sozlesmeli-canli-model-alacak.html",
+   "id": "hakkari-uni-model"
+  },
+  {
+   "baslangic": "2026-12-28",
+   "baslik": "15 sürekli işçi alımı",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-11",
+   "eklenme": "2026-12-28T06:00:00.000Z",
+   "il": "Nevşehir",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bolumler": [],
+     "destek": true,
+     "egitim": "lise",
+     "enErkenDogum": "1992-01-12",
+     "kpss": 60,
+     "sart": [
+      "MEB hijyen eğitim belgesi",
+      "3 yıl temizlik veya yemekhane deneyimi"
+     ],
+     "tur": "P94",
+     "unvan": "Destek Personeli (Temizlik Görevlisi)"
+    },
+    {
+     "adet": 1,
+     "bolumler": [],
+     "destek": true,
+     "egitim": "lise",
+     "enErkenDogum": "1992-01-12",
+     "kpss": 60,
+     "sart": [
+      "Aşçılık belgesi ve MEB hijyen belgesi",
+      "3 yıl aşçılık deneyimi"
+     ],
+     "tur": "P94",
+     "unvan": "Destek Personeli (Aşçı)"
+    },
+    {
+     "adet": 1,
+     "bolumler": [],
+     "egitim": "lise",
+     "ehliyet": "D",
+     "enErkenDogum": "1992-01-12",
+     "kpss": 60,
+     "sart": [
+      "En az 3 yıllık D sınıfı ehliyet"
+     ],
+     "tur": "P94",
+     "unvan": "Şoför"
+    },
+    {
+     "adet": 3,
+     "bolumler": [
+      "Büro Yönetimi ve Yönetici Asistanlığı"
+     ],
+     "egitim": "onlisans",
+     "enErkenDogum": "1992-01-12",
+     "kpss": 70,
+     "tur": "P93",
+     "unvan": "Büro Görevlisi"
+    },
+    {
+     "adet": 1,
+     "bolumler": [
+      "Özel Güvenlik ve Koruma"
+     ],
+     "cinsiyet": "erkek",
+     "egitim": "onlisans",
+     "kpss": 60,
+     "tur": "P93",
+     "unvan": "Koruma ve Güvenlik Görevlisi (Erkek)"
+    },
+    {
+     "adet": 1,
+     "bolumler": [
+      "Özel Güvenlik ve Koruma"
+     ],
+     "cinsiyet": "kadin",
+     "egitim": "onlisans",
+     "kpss": 60,
+     "tur": "P93",
+     "unvan": "Koruma ve Güvenlik Görevlisi (Kadın)"
+    },
+    {
+     "adet": 7,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": null,
+     "tur": "P3",
+     "unvan": "Mimar, şehir plancısı, mühendis, avukat"
+    }
+   ],
+   "kaynak": "kamuilanradari.com",
+   "kurum": "Kapadokya Alan Başkanlığı",
+   "saat": "23:59",
+   "toplam": 15,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
+   "id": "kapadokya-alan-isci"
+  },
+  {
+   "baslik": "38 strateji ve bütçe uzman yardımcısı",
+   "basvuru": "sbb.gov.tr",
+   "bitis": "2027-01-11",
+   "il": "Ankara",
+   "kadrolar": [
+    {
+     "adet": 38,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 70,
+     "unvan": "Uzman Yardımcısı"
+    }
+   ],
+   "kaynak": "memurlar.net",
+   "kurum": "Strateji ve Bütçe Başkanlığı",
+   "saat": "18:00",
+   "toplam": 38,
+   "url": "https://www.memurlar.net/ilan/87388/strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak.html",
+   "id": "sbb-uzman-yrd"
+  },
+  {
+   "baslangic": "2026-12-25",
+   "baslik": "Mülakatsız 16 sözleşmeli personel alımı",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-11",
+   "eklenme": "2026-12-25T06:00:00.000Z",
+   "il": "Şırnak",
+   "kadrolar": [
+    {
+     "adet": 5,
+     "bilgi": [
+      "Derslik, laboratuvar ve ortak alan temizliği"
+     ],
+     "bolumler": [],
+     "cinsiyet": "erkek",
+     "destek": true,
+     "egitim": "lise",
+     "enGecDogum": "1999-12-31",
+     "kpss": 60,
+     "tur": "P94",
+     "unvan": "Destek Personeli DP-1 (Erkek)"
+    },
+    {
+     "adet": 5,
+     "bolumler": [],
+     "cinsiyet": "kadin",
+     "destek": true,
+     "egitim": "lise",
+     "kpss": 60,
+     "tur": "P94",
+     "unvan": "Destek Personeli DP-2 (Kadın)"
+    },
+    {
+     "adet": 1,
+     "bolumler": [
+      "Elektrik-Elektronik Teknolojisi",
+      "Endüstriyel Otomasyon"
+     ],
+     "cinsiyet": "erkek",
+     "egitim": "lise",
+     "kpss": 60,
+     "tur": "P94",
+     "unvan": "Teknisyen T-1 (Erkek)"
+    },
+    {
+     "adet": 3,
+     "bolumler": [],
+     "cinsiyet": "erkek",
+     "egitim": "onlisans",
+     "kpss": 70,
+     "sart": [
+      "5188 sayılı Kanun'a göre geçerli özel güvenlik kimliği var mı?"
+     ],
+     "tur": "P93",
+     "unvan": "Koruma ve Güvenlik Görevlisi KG-1 (Erkek)"
+    },
+    {
+     "adet": 2,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 70,
+     "tur": "P3",
+     "unvan": "Mühendis"
+    }
+   ],
+   "kaynak": "https://www.kamuis.com.tr/kamu-personeli-alimi/sirnak-universitesi-16-sozlesmeli-personel-alacak-basvurular-basladi/1784",
+   "kurum": "Şırnak Üniversitesi",
+   "saat": "13:00",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "not": "Sınav ve mülakat yok, KPSS puan sırasıyla yerleştiriliyor."
+   },
+   "toplam": 16,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=2f53c74a-2c45-4002-9d62-4c7a08b8bfff",
+   "id": "sirnak-uni-4b"
+  },
+  {
+   "basSaat": "09:00",
+   "baslangic": "2026-12-28",
+   "baslik": "15 sözleşmeli personel alımı",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-11",
+   "eklenme": "2026-12-28T06:00:00.000Z",
+   "il": "Uşak",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bolumler": [],
+     "destek": true,
+     "egitim": "lise",
+     "kpss": 70,
+     "sart": [
+      "Kazan yakma ve bakımı ustalık belgesi"
+     ],
+     "tur": "P94",
+     "unvan": "Destek Personeli"
+    },
+    {
+     "adet": 1,
+     "bolumler": [],
+     "destek": true,
+     "egitim": "lise",
+     "ehliyet": "D",
+     "kpss": 70,
+     "sart": [
+      "En az 2 yıl deneyim"
+     ],
+     "tur": "P94",
+     "unvan": "Destek Personeli (Şoför)"
+    },
+    {
+     "adet": 2,
+     "bolumler": [
+      "İnşaat"
+     ],
+     "egitim": "lise",
+     "kpss": 70,
+     "tur": "P94",
+     "unvan": "Teknisyen"
+    },
+    {
+     "adet": 5,
+     "bolumler": [
+      "Ağız ve Diş Sağlığı"
+     ],
+     "egitim": "onlisans",
+     "kpss": 70,
+     "tur": "P93",
+     "unvan": "Sağlık Teknikeri"
+    },
+    {
+     "adet": 1,
+     "bolumler": [
+      "Radyoloji"
+     ],
+     "egitim": "onlisans",
+     "kpss": 70,
+     "tur": "P93",
+     "unvan": "Sağlık Teknikeri"
+    },
+    {
+     "adet": 2,
+     "bolumler": [
+      "Bilgisayar Programcılığı",
+      "Siber Güvenlik"
+     ],
+     "egitim": "onlisans",
+     "kpss": 70,
+     "tur": "P93",
+     "unvan": "Tekniker"
+    },
+    {
+     "adet": 3,
+     "bolumler": [],
+     "egitim": "lisans",
+     "kpss": 70,
+     "tur": "P3",
+     "unvan": "Büro Personeli"
+    }
+   ],
+   "kaynak": "memurlar.net, kamuilanradari.com",
+   "kurum": "Uşak Üniversitesi",
+   "saat": "13:00",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "not": "Asıl ve yedek listeler Personel Daire Başkanlığının sayfasında duyurulacak, ayrıca bildirim yapılmayacak.",
+    "url": "https://www.personel.usak.edu.tr"
+   },
+   "toplam": 15,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f1658061-583e-4ea2-afbd-03bf72ae4ed2",
+   "id": "usak-uni-4b"
+  },
+  {
+   "baslik": "4/B sözleşmeli personel alımı (2026/3)",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-12",
+   "il": "Rize",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 70,
+     "tur": "P3",
+     "unvan": "Sözleşmeli personel"
+    }
+   ],
+   "kaynak": "kamuilanradari.com",
+   "kurum": "Recep Tayyip Erdoğan Üniversitesi",
+   "toplam": 1,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f3197781-c62d-476c-a0fa-4e11a3c7764e",
+   "id": "rteu-2026-3"
+  },
+  {
+   "baslik": "Sözleşmeli personel alımı (2026/02)",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-13",
+   "eklenme": "2026-12-28T06:00:00.000Z",
+   "il": "Kocaeli",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bilgi": [
+      "Sözlü sınav 3-4 Şubat 2027"
+     ],
+     "bolumler": [],
+     "cinsiyet": "erkek",
+     "destek": true,
+     "egitim": "lise",
+     "enGecDogum": "2002-01-13",
+     "kpss": 60,
+     "tur": "P94",
+     "unvan": "Destek Personeli (temizlik ve taşıma, erkek)"
+    },
+    {
+     "adet": 2,
+     "bolumler": [],
+     "cinsiyet": "erkek",
+     "destek": true,
+     "egitim": "lise",
+     "enGecDogum": "2002-01-13",
+     "kpss": 60,
+     "sart": [
+      "Boya badana belgesi"
+     ],
+     "tur": "P94",
+     "unvan": "Destek Personeli (boya badana, erkek)"
+    },
+    {
+     "adet": 2,
+     "bolumler": [],
+     "cinsiyet": "kadin",
+     "destek": true,
+     "egitim": "lise",
+     "kpss": 60,
+     "tur": "P94",
+     "unvan": "Destek Personeli (temizlik ve taşıma, kadın)"
+    },
+    {
+     "adet": 1,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 70,
+     "tur": "P3",
+     "unvan": "Büro Personeli"
+    }
+   ],
+   "kaynak": "memurlar.net",
+   "kurum": "Gebze Teknik Üniversitesi",
+   "saat": "13:00",
+   "sonuc": {
+    "durum": "bekleniyor"
+   },
+   "takvim": [
+    {
+     "ad": "Sözlü sınav",
+     "bitis": "2027-02-04",
+     "tarih": "2027-02-03"
+    }
+   ],
+   "toplam": 6,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=48df0491-e4f8-4aaf-9857-a1a516d074f2",
+   "id": "gebze-teknik-2026-02"
+  },
+  {
+   "baslangic": "2026-12-30",
+   "baslik": "3 güvenlik görevlisi alımı (2026/2)",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-13",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Malatya",
+   "kadrolar": [
+    {
+     "adet": 3,
+     "bolumler": null,
+     "egitim": "onlisans",
+     "kpss": null,
+     "sart": [
+      "Süresi dolmamış özel güvenlik kimlik kartı var mı?",
+      "Erkeklerde boy en az 1,70 m, boy-kilo oranı şartı",
+      "Özel güvenlik görevlisi olarak çalışır ibareli sağlık kurulu raporu",
+      "Beden kitle endeksi belgesi (başvuru süresi içinde alınmış)"
+     ],
+     "tur": "P93",
+     "unvan": "Koruma ve Güvenlik Görevlisi"
+    }
+   ],
+   "kaynak": "memurlar.net",
+   "kurum": "Malatya Turgut Özal Üniversitesi",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "not": "Sınav yok, KPSS puan sırasıyla yerleştiriliyor. Sonuçlar üniversitenin sitesinde ve Kariyer Kapısı'nda açıklanacak.",
+    "url": "https://personel.ozal.edu.tr"
+   },
+   "toplam": 3,
+   "url": "https://www.memurlar.net/ilan/87436/malatya-turgut-ozal-universitesi-3-sozlesmeli-personel-alacak.html",
+   "id": "malatya-ozal-uni-2026-2"
+  },
+  {
+   "baslangic": "2027-01-11",
+   "baslik": "30 zabıta memuru alımı",
+   "basvuru": "Şahsen, belediye",
+   "bitis": "2027-01-13",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "İstanbul",
+   "kadrolar": [
+    {
+     "adet": 27,
+     "bolumler": [],
+     "cinsiyet": "erkek",
+     "egitim": "onlisans",
+     "ehliyet": "B",
+     "enErkenDogum": "1997-02-02",
+     "kpss": 70,
+     "sart": [
+      "Boy en az 1,67 m",
+      "Boyun 1 metreyi aşan kısmı ile kilo farkı en çok 10 kg"
+     ],
+     "tur": "P93",
+     "unvan": "Zabıta Memuru (Erkek)"
+    },
+    {
+     "adet": 3,
+     "bolumler": [],
+     "cinsiyet": "kadin",
+     "egitim": "onlisans",
+     "enErkenDogum": "1997-02-02",
+     "kpss": 70,
+     "sart": [
+      "Boy en az 1,60 m",
+      "Boyun 1 metreyi aşan kısmı ile kilo farkı en çok 10 kg"
+     ],
+     "tur": "P93",
+     "unvan": "Zabıta Memuru (Kadın)"
+    }
+   ],
+   "kaynak": "https://kpss.digital/kadro-bulucu/ilan/zeytinburnu-belediye-baskanligi-30-zabita-memuru-alimi-20270111/",
+   "kurum": "Zeytinburnu Belediyesi",
+   "sonuc": {
+    "durum": "bekleniyor"
+   },
+   "takvim": [
+    {
+     "ad": "Sınava girecekler ilan edilir",
+     "tarih": "2027-01-20"
+    },
+    {
+     "ad": "Sözlü ve uygulamalı sınav",
+     "tarih": "2027-02-01"
+    }
+   ],
+   "toplam": 30,
+   "url": "https://yerelyonetimler.csb.gov.tr/zeytinburnu-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-duyuru-479522",
+   "id": "zeytinburnu-zabita"
+  },
+  {
+   "basSaat": "09:00",
+   "baslangic": "2026-12-31",
+   "baslik": "Sınavsız 3 sözleşmeli personel alımı",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-14",
+   "eklenme": "2026-12-31T06:04:00.000Z",
+   "il": "Gaziantep",
+   "kadrolar": [
+    {
+     "bolumler": null,
+     "egitim": "lise",
+     "kpss": 60,
+     "sart": [
+      "Unvan, bölüm, deneyim ve belge şartı resmî ilanda",
+      "35 yaş sınırı görünüyor, bu kadro için geçerli mi?"
+     ],
+     "tur": "P94",
+     "unvan": "Sözleşmeli personel (lise kadrosu)"
+    },
+    {
+     "bolumler": null,
+     "egitim": "onlisans",
+     "kpss": 60,
+     "sart": [
+      "Unvan, bölüm, deneyim ve belge şartı resmî ilanda",
+      "35 yaş sınırı görünüyor, bu kadro için geçerli mi?"
+     ],
+     "tur": "P93",
+     "unvan": "Sözleşmeli personel (ön lisans kadrosu)"
+    },
+    {
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 60,
+     "tur": "P3",
+     "unvan": "Sözleşmeli personel (lisans kadrosu)"
+    }
+   ],
+   "kaynak": "https://www.memurlar.net/ilan/87481/gaziantep-islam-bilim-ve-teknoloji-universitesi-3-sozlesmeli-personel-alim-ilani.html",
+   "kurum": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi",
+   "saat": "13:00",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "not": "Sınav yok, KPSS puan sırasıyla yerleştiriliyor.",
+    "tarih": "2027-01-21",
+    "url": "https://www.gibtu.edu.tr"
+   },
+   "takvim": [
+    {
+     "ad": "Sonuçlar açıklanır",
+     "tarih": "2027-01-21"
+    }
+   ],
+   "toplam": 3,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=0d6ab5f4-7e97-4d13-8b22-227d6252c875",
+   "uyari": "Kaynaklar unvanları ve bölüm şartlarını yazmıyor, kadroları resmî ilandan kontrol et.",
+   "id": "gaziantep-islam-uni-4b"
+  },
+  {
+   "basSaat": "09:00",
+   "baslangic": "2026-12-31",
+   "baslik": "Sınavsız 5 sözleşmeli personel alımı (2026-03)",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-14",
+   "eklenme": "2026-12-31T06:04:00.000Z",
+   "il": "Malatya",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bolumler": null,
+     "destek": true,
+     "egitim": "lise",
+     "kpss": 60,
+     "sart": [
+      "Temizlik hizmetinde en az 90 gün deneyim",
+      "Yaş ve cinsiyet şartı resmî ilanda"
+     ],
+     "tur": "P94",
+     "unvan": "Destek Personeli (Hizmetli)"
+    },
+    {
+     "adet": 1,
+     "bolumler": [
+      "Elektrik-Elektronik"
+     ],
+     "egitim": "lise",
+     "kpss": null,
+     "sart": [
+      "Kamera ve güvenlik sistemlerinde en az 1 yıl deneyim"
+     ],
+     "tur": "P94",
+     "unvan": "Teknisyen (Elektrik-Elektronik)"
+    },
+    {
+     "adet": 3,
+     "bolumler": [
+      "Ağız ve Diş Sağlığı"
+     ],
+     "egitim": "onlisans",
+     "kpss": null,
+     "tur": "P93",
+     "unvan": "Sağlık Teknikeri (Ağız ve Diş Sağlığı)"
+    }
+   ],
+   "kaynak": "https://www.memurlar.net/ilan/87555/inonu-universitesi-5-sozlesmeli-personel-alim-ilani.html",
+   "kurum": "İnönü Üniversitesi",
+   "saat": "13:00",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "not": "Sınav yok, KPSS puan sırasıyla yerleştiriliyor. Sonuçlar Kariyer Kapısı'nda görülebilecek."
+   },
+   "toplam": 5,
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7aba7c6d-f65a-498f-be6c-a8b72c61ff89",
+   "id": "inonu-uni-2026-03"
+  },
+  {
+   "basSaat": "09:00",
+   "baslangic": "2026-12-31",
+   "baslik": "Sınavsız 8 sözleşmeli personel alımı (S2026/4)",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-14",
+   "eklenme": "2026-12-31T06:04:00.000Z",
+   "il": "İzmir",
+   "kadrolar": [
+    {
+     "adet": 4,
+     "bilgi": [
+      "Temizlik, basit bakım onarım, bahçe bakımı ve taşıma işleri, gerektiğinde vardiya",
+      "İlanda yalnız bir pozisyona başvurulabilir"
+     ],
+     "bolumler": [],
+     "cinsiyet": "erkek",
+     "destek": true,
+     "egitim": "lise",
+     "enErkenDogum": "1987-01-15",
+     "kpss": 60,
+     "sart": [
+      "Yükseköğretim mezunu veya ön lisans/lisans öğrencisi olmamak",
+      "Temizlik görevini sürekli yapmaya engel sağlık sorunu olmamak",
+      "Sözleşme aşamasında İzmir'de ikamet etmek"
+     ],
+     "tur": "P94",
+     "unvan": "Destek Personeli (Temizlik, Erkek)"
+    },
+    {
+     "adet": 3,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 70,
+     "tur": "P3",
+     "unvan": "Büro Personeli"
+    },
+    {
+     "adet": 1,
+     "bolumler": [
+      "Bilgisayar Mühendisliği",
+      "Yazılım Mühendisliği",
+      "Bilişim Sistemleri Mühendisliği"
+     ],
+     "egitim": "lisans",
+     "kpss": 70,
+     "tur": "P3",
+     "unvan": "Mühendis (Bilgisayar)"
+    }
+   ],
+   "kaynak": "memurlar.net, gazetememur.com",
+   "kurum": "İzmir Demokrasi Üniversitesi",
+   "saat": "13:00",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "not": "Yazılı veya sözlü sınav yok, KPSS puan sırasıyla yerleştiriliyor. Pozisyonun 10 katı yedek belirleniyor.",
+    "tarih": "2027-01-29",
+    "url": "https://pdb.idu.edu.tr"
+   },
+   "takvim": [
+    {
+     "ad": "Sonuçlar açıklanır",
+     "tarih": "2027-01-29"
+    }
+   ],
+   "toplam": 8,
+   "url": "https://www.memurlar.net/ilan/87478/izmir-demokrasi-universitesi-8-sozlesmeli-personel-alim-ilani.html",
+   "id": "izmir-demokrasi-uni-2026-4"
+  },
+  {
+   "baslangic": "2026-12-24",
+   "baslik": "4 uzman personel alımı",
+   "basvuru": "Resmî ilanda",
+   "bitis": "2027-01-14",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Kastamonu, Çankırı, Sinop",
+   "kadrolar": [
+    {
+     "adet": 4,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 80,
+     "sart": [
+      "Dil puanı en az 70"
+     ],
+     "unvan": "Uzman Personel"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "Kuzey Anadolu Kalkınma Ajansı",
+   "toplam": 4,
+   "url": "https://kpss.digital/kadro-bulucu/ilan/kuzey-anadolu-kalkinma-ajansi-4-alimi-20261224/",
+   "id": "kuzka-uzman"
+  },
+  {
+   "baslik": "Müfettiş yardımcılığı giriş sınavı",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-15",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Ankara",
+   "kadrolar": [
+    {
+     "adet": 8,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 80,
+     "unvan": "Müfettiş Yardımcısı"
+    }
+   ],
+   "kaynak": "kamuilanradari.com",
+   "kurum": "Vakıflar Genel Müdürlüğü",
+   "toplam": 8,
+   "url": "https://kamuilanradari.com/alimlar/kpss-alimlari?sayfa=2",
+   "id": "vakiflar-mufettis-yrd"
+  },
+  {
+   "baslangic": "2027-01-18",
+   "baslik": "1 zabıta memuru alımı",
+   "basvuru": "Belediye",
+   "bitis": "2027-01-20",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Niğde",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 65,
+     "tur": "P3",
+     "unvan": "Zabıta Memuru"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "Bozköy Belediyesi",
+   "toplam": 1,
+   "url": "https://kpss.digital/kadro-bulucu/ilan/bozkoy-belediye-baskanligi-1-zabita-memuru-alimi-20270118/",
+   "id": "bozkoy-zabita"
+  },
+  {
+   "baslangic": "2027-01-06",
+   "baslik": "1 uzman ve 1 destek personeli alımı",
+   "basvuru": "Resmî ilanda",
+   "bitis": "2027-01-20",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Gaziantep, Adıyaman",
+   "kadrolar": [
+    {
+     "adet": 2,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 70,
+     "sart": [
+      "Dil puanı en az 70"
+     ],
+     "unvan": "Uzman ve Destek Personeli (büro görevlisi)"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "İpekyolu Kalkınma Ajansı",
+   "toplam": 2,
+   "url": "https://kpss.digital/kadro-bulucu/ilan/ipekyolu-kalkinma-ajansi-2-sozlesmeli-personel-alimi-20270106/",
+   "id": "ipekyolu-kalkinma-ajansi"
+  },
+  {
+   "baslangic": "2027-01-18",
+   "baslik": "1 memur alımı (lisans, düzeltme ilanı)",
+   "basvuru": "Belediye",
+   "bitis": "2027-01-20",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Kırşehir",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bolumler": [
+      "İşletme",
+      "İstatistik",
+      "İktisat"
+     ],
+     "egitim": "lisans",
+     "kpss": 55,
+     "tur": "P3",
+     "unvan": "Memur"
+    }
+   ],
+   "kaynak": "kpss.digital, kamuilanradari.com",
+   "kurum": "Mucur Belediyesi",
+   "toplam": 1,
+   "url": "https://kpss.digital/kadro-bulucu/ilan/mucur-belediye-baskanligi-1-memur-alimi-20270118/",
+   "id": "mucur-memur"
+  },
+  {
+   "baslangic": "2027-01-20",
+   "baslik": "2 sözleşmeli mühendis alımı",
+   "basvuru": "Belediye",
+   "bitis": "2027-01-22",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Afyonkarahisar",
+   "kadrolar": [
+    {
+     "adet": 2,
+     "bolumler": [
+      "İnşaat Mühendisliği",
+      "Harita Mühendisliği"
+     ],
+     "egitim": "lisans",
+     "kpss": 70,
+     "tur": "P3",
+     "unvan": "Mühendis (inşaat, harita)"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "Emirdağ Belediyesi",
+   "toplam": 2,
+   "url": "https://kpss.digital/kadro-bulucu/ilan/emirdag-belediye-baskanligi-2-sozlesmeli-personel-alimi-20270120/",
+   "id": "emirdag-muhendis"
+  },
+  {
+   "baslik": "74 uzman yardımcısı alımı",
+   "basvuru": "Resmî ilanda",
+   "bitis": "2027-01-22",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "kadrolar": [
+    {
+     "adet": 74,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": null,
+     "unvan": "Uzman Yardımcısı"
+    }
+   ],
+   "kaynak": "memurlar.net",
+   "kurum": "Hazine ve Maliye Bakanlığı",
+   "toplam": 74,
+   "url": "https://www.memurlar.net/ilan/87400/hazine-ve-maliye-bakanligi-74-uzman-yardimcisi-alacak.html",
+   "id": "hazine-74-uzman-yrd"
+  },
+  {
+   "basSaat": "10:00",
+   "baslangic": "2027-01-11",
+   "baslik": "245 personel alımı (225 sözleşmeli, 20 kadrolu)",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-01-22",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Merkez ve taşra teşkilatı",
+   "kadrolar": [
+    {
+     "bilgi": [
+      "KPSS sırasına göre pozisyonun 3 katı aday sözlüye çağrılıyor, sözlüden en az 70 gerekiyor"
+     ],
+     "bolumler": null,
+     "egitim": null,
+     "kpss": null,
+     "sart": [
+      "Öğrenim, bölüm, taban puan ve yaş şartı ilanın ekli listesinde, oradan kontrol et",
+      "Vardiyalı çalışmaya engel olmamak"
+     ],
+     "unvan": "Gümrük Muhafaza Memuru ve Muayene Memuru (sözleşmeli)"
+    },
+    {
+     "bilgi": [
+      "Yazılı veya sözlü sınav yok, KPSS puanı ve il tercihine göre yerleştiriliyor"
+     ],
+     "bolumler": null,
+     "destek": true,
+     "egitim": null,
+     "kpss": null,
+     "sart": [
+      "Öğrenim, taban puan ve yaş şartı ilanın ekli listesinde, oradan kontrol et"
+     ],
+     "unvan": "Destek Personeli (Temizlik, sözleşmeli)"
+    },
+    {
+     "bilgi": [
+      "Yazılı veya sözlü sınav yok"
+     ],
+     "bolumler": null,
+     "destek": true,
+     "egitim": null,
+     "kpss": null,
+     "sart": [
+      "Öğrenim, taban puan ve belge şartı ilanın ekli listesinde, oradan kontrol et"
+     ],
+     "unvan": "Destek Personeli (Basit Bakım Onarım, sözleşmeli)"
+    },
+    {
+     "bilgi": [
+      "Yazılı veya sözlü sınav yok"
+     ],
+     "bolumler": null,
+     "destek": true,
+     "egitim": null,
+     "kpss": null,
+     "sart": [
+      "Ehliyet sınıfı, öğrenim ve taban puan ilanın ekli listesinde, oradan kontrol et"
+     ],
+     "unvan": "Destek Personeli (Şoför, sözleşmeli)"
+    },
+    {
+     "adet": 20,
+     "bilgi": [
+      "Yazılı veya sözlü sınav yok"
+     ],
+     "bolumler": null,
+     "egitim": null,
+     "kpss": null,
+     "sart": [
+      "Öğrenim, bölüm ve taban puan ilanın ekli listesinde, oradan kontrol et"
+     ],
+     "unvan": "Memur ve Makinist (kadrolu)"
+    }
+   ],
+   "kaynak": "memurlar.net",
+   "kurum": "Ticaret Bakanlığı",
+   "saat": "17:00",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "not": "Sonuçlar ticaret.gov.tr ve Kariyer Kapısı'nda ilan edilecek."
+   },
+   "toplam": 245,
+   "url": "https://www.memurlar.net/ilan/87423/ticaret-bakanligi-245-personel-alacak.html",
+   "id": "ticaret-bakanligi-245"
+  },
+  {
+   "baslangic": "2027-01-25",
+   "baslik": "3 mimar alımı",
+   "basvuru": "Belediye",
+   "bitis": "2027-01-27",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Adıyaman",
+   "kadrolar": [
+    {
+     "adet": 3,
+     "bolumler": [
+      "Mimarlık"
+     ],
+     "egitim": "lisans",
+     "kpss": 65,
+     "tur": "P3",
+     "unvan": "Mimar"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "Adıyaman Belediyesi",
+   "toplam": 3,
+   "url": "https://kpss.digital/kadro-bulucu/ilan/adiyaman-belediye-baskanligi-3-mimar-alimi-20270125/",
+   "id": "adiyaman-mimar"
+  },
+  {
+   "baslangic": "2027-01-25",
+   "baslik": "1 sözleşmeli şehir plancısı alımı",
+   "basvuru": "Belediye",
+   "bitis": "2027-01-27",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Karabük",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bolumler": [
+      "Şehir ve Bölge Planlama"
+     ],
+     "egitim": "lisans",
+     "kpss": 70,
+     "tur": "P3",
+     "unvan": "Şehir Plancısı"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "Safranbolu Belediyesi",
+   "toplam": 1,
+   "url": "https://kpss.digital/kadro-bulucu/ilan/safranbolu-belediye-baskanligi-1-sozlesmeli-personel-alimi-20270125/",
+   "id": "safranbolu-sehir-plancisi"
+  },
+  {
+   "baslangic": "2027-01-25",
+   "baslik": "100 itfaiye eri alımı",
+   "basvuru": "Şahsen, Sancak İtfaiye Merkezi",
+   "bitis": "2027-01-29",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Konya",
+   "kadrolar": [
+    {
+     "adet": 91,
+     "bolumler": [
+      "İtfaiyecilik ve Yangın Güvenliği",
+      "İtfaiyecilik ve Sivil Savunma",
+      "Sivil Savunma ve İtfaiyecilik"
+     ],
+     "cinsiyet": "erkek",
+     "egitim": "onlisans",
+     "ehliyet": "C",
+     "enErkenDogum": "1997-02-23",
+     "kpss": 65,
+     "sart": [
+      "Boy en az 1,67 m"
+     ],
+     "tur": "P93",
+     "unvan": "İtfaiye Eri (itfaiyecilik)"
+    },
+    {
+     "adet": 6,
+     "bolumler": [
+      "Mekatronik",
+      "Otomotiv Teknolojisi",
+      "Oto Elektrik-Elektronik",
+      "Motor",
+      "Makine Motor"
+     ],
+     "cinsiyet": "erkek",
+     "egitim": "onlisans",
+     "ehliyet": "B",
+     "enErkenDogum": "1997-02-23",
+     "kpss": 65,
+     "sart": [
+      "Boy en az 1,67 m"
+     ],
+     "tur": "P93",
+     "unvan": "İtfaiye Eri (motor, mekatronik)"
+    },
+    {
+     "adet": 3,
+     "bolumler": [
+      "Elektronik Haberleşme Teknolojisi",
+      "Elektronik Haberleşme",
+      "Haberleşme",
+      "Haberleşme Teknolojisi"
+     ],
+     "cinsiyet": "erkek",
+     "egitim": "onlisans",
+     "ehliyet": "B",
+     "enErkenDogum": "1997-02-23",
+     "kpss": 65,
+     "sart": [
+      "Boy en az 1,67 m"
+     ],
+     "tur": "P93",
+     "unvan": "İtfaiye Eri (haberleşme)"
+    }
+   ],
+   "kaynak": "https://kpss.digital/kadro-bulucu/ilan/konya-buyuksehir-belediye-baskanligi-100-itfaiye-eri-alimi-20270125/",
+   "kurum": "Konya Büyükşehir Belediyesi",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "url": "https://www.konya.bel.tr"
+   },
+   "takvim": [
+    {
+     "ad": "Sınava girecekler ilan edilir",
+     "tarih": "2027-02-18"
+    },
+    {
+     "ad": "Sözlü ve uygulamalı sınav, 09.00",
+     "tarih": "2027-02-22"
+    }
+   ],
+   "toplam": 100,
+   "url": "https://yerelyonetimler.csb.gov.tr/konya-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alim-ilani-duyuru-479817",
+   "id": "konya-bsb-itfaiye"
+  },
+  {
+   "baslangic": "2027-01-27",
+   "baslik": "4 zabıta memuru alımı",
+   "basvuru": "Belediye",
+   "bitis": "2027-01-29",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Rize",
+   "kadrolar": [
+    {
+     "adet": 4,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 70,
+     "tur": "P3",
+     "unvan": "Zabıta Memuru"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "Pazar Belediyesi (Rize)",
+   "toplam": 4,
+   "url": "https://kpss.digital/kadro-bulucu/ilan/pazar-rize-belediye-baskanligi-4-memur-alimi-20270127/",
+   "id": "pazar-rize-zabita"
+  },
+  {
+   "baslik": "18 sınai mülkiyet uzman yardımcısı alımı",
+   "basvuru": "Resmî ilanda",
+   "bitis": "2027-01-30",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "kadrolar": [
+    {
+     "adet": 18,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": null,
+     "unvan": "Sınai Mülkiyet Uzman Yardımcısı"
+    }
+   ],
+   "kaynak": "memurlar.net",
+   "kurum": "Türk Patent ve Marka Kurumu",
+   "toplam": 18,
+   "url": "https://www.memurlar.net/ilan/87422/turk-patent-ve-marka-kurumu-18-sinai-mulkiyet-uzman-yardimcisi-alacak.html",
+   "id": "turk-patent-uzman-yrd"
+  },
+  {
+   "baslik": "25 şehir içi otobüs şoförü alımı",
+   "basvuru": "Resmî ilanda",
+   "bitis": "2027-01-31",
+   "eklenme": "2026-12-29T22:05:00.000Z",
+   "il": "Denizli",
+   "kadrolar": [
+    {
+     "adet": 25,
+     "bolumler": null,
+     "egitim": null,
+     "ehliyet": "D",
+     "kpss": 0,
+     "kpssYok": true,
+     "unvan": "Şehir içi otobüs şoförü"
+    }
+   ],
+   "kaynak": "https://kamuatlas.com/kurum/sbb-kamu-ilan-portali",
+   "kurum": "Denizli Büyükşehir Belediyesi Ulaşım A.Ş.",
+   "sonuc": {
+    "durum": "bekleniyor"
+   },
+   "toplam": 25,
+   "url": "https://kamuatlas.com/kadro/sehir-ici-otobus-soforu-yolcu-tasima-denizli-buyuksehir-belediyesi-ulasim-sanayi-ticare-denizli-0c60c527-9dda-47c7-aed5-e2723e0f85c4",
+   "id": "denizli-ulasim-sofor"
+  },
+  {
+   "baslik": "Uzman yardımcısı temini",
+   "basvuru": "Resmî ilanda",
+   "bitis": "2027-02-01",
+   "eklenme": "2026-12-30T14:04:00.000Z",
+   "kadrolar": [
+    {
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": null,
+     "unvan": "Uzman Yardımcısı"
+    }
+   ],
+   "kaynak": "kamuilanradari.com",
+   "kurum": "Millî Savunma Bakanlığı",
+   "url": "https://kamuilanradari.com/",
+   "id": "msb-uzman-yrd"
+  },
+  {
+   "baslangic": "2027-02-01",
+   "baslik": "1 şehir plancısı alımı",
+   "basvuru": "Şahsen, posta veya e-posta, belediye",
+   "bitis": "2027-02-03",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Erzurum",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bolumler": [
+      "Şehir ve Bölge Planlama"
+     ],
+     "egitim": "lisans",
+     "kpss": 70,
+     "sart": [
+      "Dil puanı en az 60"
+     ],
+     "tur": "P3",
+     "unvan": "Şehir Plancısı"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "Pazaryolu Belediyesi",
+   "takvim": [
+    {
+     "ad": "Sınava girecekler ilan edilir",
+     "tarih": "2027-02-16"
+    },
+    {
+     "ad": "Sözlü sınav, 10.00",
+     "tarih": "2027-02-23"
+    }
+   ],
+   "toplam": 1,
+   "url": "https://kpss.digital/kadro-bulucu/ilan/pazaryolu-belediye-baskanligi-1-memur-alimi-20270201/",
+   "id": "pazaryolu-sehir-plancisi"
+  },
+  {
+   "baslangic": "2027-02-01",
+   "baslik": "5 itfaiye eri alımı",
+   "basvuru": "Şahsen, belediye",
+   "bitis": "2027-02-03",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Yozgat",
+   "kadrolar": [
+    {
+     "adet": 3,
+     "bolumler": [
+      "Harita ve Kadastro",
+      "Adalet",
+      "Sivil Savunma ve İtfaiyecilik"
+     ],
+     "cinsiyet": "erkek",
+     "egitim": "onlisans",
+     "ehliyet": "B",
+     "enErkenDogum": "1997-02-17",
+     "kpss": 60,
+     "sart": [
+      "Boy en az 1,67 m",
+      "Boyun 1 metreyi aşan kısmı ile kilo farkı en çok 10 kg"
+     ],
+     "tur": "P93",
+     "unvan": "İtfaiye Eri (ön lisans)"
+    },
+    {
+     "adet": 2,
+     "bolumler": [
+      "Siyaset Bilimi ve Kamu Yönetimi",
+      "Çalışma Ekonomisi ve Endüstri İlişkileri"
+     ],
+     "cinsiyet": "erkek",
+     "egitim": "lisans",
+     "ehliyet": "B",
+     "enErkenDogum": "1997-02-17",
+     "kpss": 55,
+     "tur": "P3",
+     "unvan": "İtfaiye Eri (lisans)"
+    }
+   ],
+   "kaynak": "https://kpss.digital/kadro-bulucu/ilan/saraykent-belediye-baskanligi-5-itfaiye-eri-alimi-20270201/",
+   "kurum": "Saraykent Belediyesi",
+   "sonuc": {
+    "durum": "bekleniyor"
+   },
+   "takvim": [
+    {
+     "ad": "Sözlü ve uygulamalı sınav, 09.00",
+     "tarih": "2027-02-16"
+    }
+   ],
+   "toplam": 5,
+   "url": "https://yerelyonetimler.csb.gov.tr/yozgat-ili-saraykent-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alim-ilani-duyuru-480008",
+   "id": "saraykent-itfaiye"
+  },
+  {
+   "baslangic": "2027-02-01",
+   "baslik": "1 sözleşmeli mühendis alımı",
+   "basvuru": "Belediye",
+   "bitis": "2027-02-04",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Yozgat",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 65,
+     "tur": "P3",
+     "unvan": "Mühendis"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "Çandır Belediyesi",
+   "toplam": 1,
+   "url": "https://kpss.digital/kadro-bulucu/ilan/candir-belediye-baskanligi-1-sozlesmeli-muhendis-alimi-20270201/",
+   "id": "candir-muhendis"
+  },
+  {
+   "baslangic": "2027-02-01",
+   "baslik": "12 mühendis alımı",
+   "basvuru": "Kariyer Kapısı",
+   "bitis": "2027-02-05",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Tekirdağ",
+   "kadrolar": [
+    {
+     "adet": 12,
+     "bolumler": [
+      "Elektrik Mühendisliği",
+      "Makine Mühendisliği",
+      "İnşaat Mühendisliği"
+     ],
+     "egitim": "lisans",
+     "ehliyet": "B",
+     "kpss": 70,
+     "tur": "P3",
+     "unvan": "Mühendis (4 elektrik, 4 makine, 4 inşaat)"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "Tekirdağ Büyükşehir Belediyesi",
+   "takvim": [
+    {
+     "ad": "Sözlü sınav, 09.00",
+     "bitis": "2027-03-03",
+     "tarih": "2027-03-01"
+    }
+   ],
+   "toplam": 12,
+   "url": "https://kpss.digital/kadro-bulucu/ilan/tekirdag-buyuksehir-belediye-baskanligi-12-memur-alimi-20270201/",
+   "id": "tekirdag-bsb-muhendis"
+  },
+  {
+   "baslik": "2 şoför ve itfaiye eri alımı",
+   "basvuru": "Belediye",
+   "bitis": "2027-02-10",
+   "eklenme": "2026-12-30T14:04:00.000Z",
+   "il": "Yozgat",
+   "kadrolar": [
+    {
+     "bolumler": null,
+     "egitim": "onlisans",
+     "kpss": 60,
+     "sart": [
+      "Bölüm, ehliyet sınıfı, yaş ve boy şartı resmî ilanda"
+     ],
+     "tur": "P93",
+     "unvan": "Şoför / İtfaiye Eri (ön lisans)"
+    },
+    {
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 70,
+     "tur": "P3",
+     "unvan": "Şoför / İtfaiye Eri (lisans)"
+    }
+   ],
+   "kaynak": "https://kamuilanradari.com/ilanlar/yerel-002e02e0802fd23b79b6",
+   "kurum": "Akdağmadeni Belediyesi",
+   "sonuc": {
+    "durum": "bekleniyor"
+   },
+   "toplam": 2,
+   "url": "https://yerelyonetimler.csb.gov.tr/yozgat-ili-akdagmadeni-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-ve-itfaiye-eri-alim-ilani-duyuru-480176",
+   "uyari": "Hangi kadronun ön lisans, hangisinin lisans istediği kaynakta açık değil, resmî ilandan doğrula.",
+   "id": "akdagmadeni-sofor-itfaiye"
+  },
+  {
+   "baslik": "2 memur alımı",
+   "basvuru": "Belediye",
+   "bitis": "2027-02-10",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Kayseri",
+   "kadrolar": [
+    {
+     "adet": 2,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 60,
+     "tur": "P3",
+     "unvan": "Memur"
+    }
+   ],
+   "kaynak": "kamuilanradari.com",
+   "kurum": "Bünyan Belediyesi",
+   "toplam": 2,
+   "url": "https://kamuilanradari.com/alimlar/kpss-alimlari?sayfa=2",
+   "id": "bunyan-memur"
+  },
+  {
+   "baslangic": "2027-02-08",
+   "baslik": "3 mühendis ve mimar alımı",
+   "basvuru": "Şahsen, posta veya e-posta, belediye",
+   "bitis": "2027-02-10",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "İzmir",
+   "kadrolar": [
+    {
+     "adet": 3,
+     "bolumler": [
+      "İnşaat Mühendisliği",
+      "Mimarlık"
+     ],
+     "egitim": "lisans",
+     "ehliyet": "B",
+     "kpss": 70,
+     "tur": "P3",
+     "unvan": "Mühendis (2 inşaat) ve Mimar (1)"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "Dikili Belediyesi",
+   "takvim": [
+    {
+     "ad": "Sınava girecekler ilan edilir",
+     "tarih": "2027-02-15"
+    },
+    {
+     "ad": "Sözlü sınav, 09.30",
+     "tarih": "2027-02-25"
+    }
+   ],
+   "toplam": 3,
+   "url": "https://kpss.digital/kadro-bulucu/ilan/dikili-izmir-belediye-baskanligi-3-memur-alimi-20270208/",
+   "id": "dikili-muhendis-mimar"
+  },
+  {
+   "baslangic": "2027-02-09",
+   "baslik": "146 memur alımı",
+   "basvuru": "memuralim.konya.bel.tr",
+   "bitis": "2027-02-11",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Konya",
+   "kadrolar": [
+    {
+     "adet": 16,
+     "bolumler": [
+      "Mahalli İdareler",
+      "Adalet",
+      "Hukuk Büro Yönetimi ve Sekreterliği"
+     ],
+     "egitim": "onlisans",
+     "ehliyet": "B",
+     "kpss": 60,
+     "tur": "P93",
+     "unvan": "Memur (ön lisans)"
+    },
+    {
+     "adet": 3,
+     "bolumler": [
+      "Bilgisayar Programcılığı",
+      "Çevre",
+      "Çevre Sağlığı",
+      "Çevre Koruma ve Kontrol",
+      "Elektrik"
+     ],
+     "egitim": "onlisans",
+     "ehliyet": "B",
+     "kpss": 70,
+     "tur": "P93",
+     "unvan": "Tekniker (bilgisayar, çevre, elektrik)"
+    },
+    {
+     "adet": 25,
+     "bolumler": [
+      "Harita ve Kadastro",
+      "İnşaat",
+      "Makine"
+     ],
+     "egitim": "onlisans",
+     "ehliyet": "B",
+     "kpss": 65,
+     "tur": "P93",
+     "unvan": "Tekniker (harita, inşaat, makine)"
+    },
+    {
+     "adet": 36,
+     "bolumler": [
+      "Kamu Yönetimi",
+      "Siyaset Bilimi",
+      "İşletme",
+      "İktisat"
+     ],
+     "egitim": "lisans",
+     "ehliyet": "B",
+     "kpss": 60,
+     "tur": "P3",
+     "unvan": "Memur (lisans)"
+    },
+    {
+     "adet": 66,
+     "bolumler": null,
+     "egitim": "lisans",
+     "ehliyet": "B",
+     "kpss": 70,
+     "tur": "P3",
+     "unvan": "Mühendis, mimar, şehir plancısı, tercüman"
+    }
+   ],
+   "kaynak": "https://kpss.digital/kadro-bulucu/ilan/konya-buyuksehir-belediye-baskanligi-146-memur-alimi-20270209/",
+   "kurum": "Konya Büyükşehir Belediyesi",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "url": "https://www.konya.bel.tr"
+   },
+   "takvim": [
+    {
+     "ad": "Sınava girecekler ilan edilir",
+     "tarih": "2027-02-18"
+    },
+    {
+     "ad": "Sözlü sınav, 08.30",
+     "tarih": "2027-03-23"
+    }
+   ],
+   "toplam": 146,
+   "url": "https://yerelyonetimler.csb.gov.tr/konya-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-479818",
+   "id": "konya-bsb-146-memur"
+  },
+  {
+   "baslangic": "2027-02-08",
+   "baslik": "4 sözleşmeli mühendis ve mimar alımı",
+   "basvuru": "Resmî ilanda",
+   "bitis": "2027-02-12",
+   "eklenme": "2026-12-30T14:04:00.000Z",
+   "il": "Bilecik",
+   "kadrolar": [
+    {
+     "adet": 4,
+     "bolumler": [
+      "İnşaat Mühendisliği",
+      "Elektrik-Elektronik Mühendisliği",
+      "Mimarlık"
+     ],
+     "egitim": "lisans",
+     "kpss": 60,
+     "tur": "P3",
+     "unvan": "Mühendis (2 inşaat, 1 elektrik-elektronik) ve Mimar (1)"
+    }
+   ],
+   "kaynak": "memurlar.net",
+   "kurum": "Bilecik İl Özel İdaresi",
+   "toplam": 4,
+   "url": "https://www.memurlar.net/haber/1188640/en-az-70-kpss-puani-yeterli-sbb-38-uzman-yardimcisi-alacak.html",
+   "id": "bilecik-il-ozel-idaresi"
+  },
+  {
+   "baslik": "3 uzman personel alımı",
+   "basvuru": "Resmî ilanda",
+   "bitis": "2027-02-15",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "kadrolar": [
+    {
+     "adet": 3,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": null,
+     "unvan": "Uzman Personel"
+    }
+   ],
+   "kaynak": "memurlar.net",
+   "kurum": "Güney Ege Kalkınma Ajansı",
+   "toplam": 3,
+   "url": "https://www.memurlar.net/ilan/87421/guney-ege-kalkinma-ajansi-3-uzman-personel-alacak.html",
+   "id": "guney-ege-kalkinma-ajansi"
+  },
+  {
+   "baslik": "2 memur alımı",
+   "basvuru": "Belediye",
+   "bitis": "2027-02-17",
+   "eklenme": "2026-12-30T14:04:00.000Z",
+   "il": "İzmir",
+   "kadrolar": [
+    {
+     "adet": 2,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 60,
+     "unvan": "Memur"
+    }
+   ],
+   "kaynak": "kamuilanradari.com",
+   "kurum": "Çeşme Belediyesi",
+   "toplam": 2,
+   "url": "https://kamuilanradari.com/alimlar/kpss-alimlari?sayfa=2",
+   "id": "cesme-memur"
+  },
+  {
+   "baslik": "1 sözleşmeli eğitmen alımı",
+   "basvuru": "Belediye",
+   "bitis": "2027-02-17",
+   "eklenme": "2026-12-30T14:04:00.000Z",
+   "il": "Ordu",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bolumler": null,
+     "egitim": "onlisans",
+     "kpss": 70,
+     "sart": [
+      "Aranan ön lisans bölümü ve belge şartı resmî ilanda"
+     ],
+     "tur": "P93",
+     "unvan": "Eğitmen"
+    }
+   ],
+   "kaynak": "https://kamuilanradari.com/ilanlar/yerel-95223e183c5fb5196c0c",
+   "kurum": "Mesudiye Belediyesi",
+   "sonuc": {
+    "durum": "bekleniyor"
+   },
+   "toplam": 1,
+   "url": "https://yerelyonetimler.csb.gov.tr/ordu-ili-mesudiye-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani-duyuru-480145",
+   "id": "mesudiye-egitmen"
+  },
+  {
+   "baslangic": "2027-02-15",
+   "baslik": "1 sözleşmeli mimar alımı",
+   "basvuru": "Belediye",
+   "bitis": "2027-02-17",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Rize",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bolumler": [
+      "Mimarlık"
+     ],
+     "egitim": "lisans",
+     "kpss": 80,
+     "tur": "P3",
+     "unvan": "Mimar"
+    }
+   ],
+   "kaynak": "kpss.digital",
+   "kurum": "Pazar Belediyesi (Rize)",
+   "toplam": 1,
+   "url": "https://kpss.digital/kadro-bulucu/ilan/pazar-rize-belediye-baskanligi-1-sozlesmeli-personel-alimi-20270215/",
+   "id": "pazar-rize-mimar"
+  },
+  {
+   "baslangic": "2027-02-15",
+   "baslik": "40 itfaiye eri alımı",
+   "basvuru": "Şahsen, İtfaiye Dairesi Ata Eğitim Merkezi",
+   "bitis": "2027-02-19",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "Mersin",
+   "kadrolar": [
+    {
+     "adet": 40,
+     "bolumler": [
+      "İtfaiyecilik ve Sivil Savunma",
+      "İtfaiyecilik ve Yangın Güvenliği",
+      "Sivil Savunma ve İtfaiyecilik"
+     ],
+     "egitim": "onlisans",
+     "ehliyet": "C",
+     "enErkenDogum": "1997-03-17",
+     "kpss": 60,
+     "sart": [
+      "Boy erkeklerde en az 1,67 m, kadınlarda 1,60 m",
+      "Boyun 1 metreyi aşan kısmı ile kilo farkı en çok 10 kg"
+     ],
+     "tur": "P93",
+     "unvan": "İtfaiye Eri"
+    }
+   ],
+   "kaynak": "https://kpss.digital/kadro-bulucu/ilan/mersin-buyuksehir-belediye-baskanligi-40-itfaiye-eri-alimi-20270215/",
+   "kurum": "Mersin Büyükşehir Belediyesi",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "url": "https://www.mersin.bel.tr"
+   },
+   "takvim": [
+    {
+     "ad": "Sınava girecekler ilan edilir",
+     "tarih": "2027-03-03"
+    },
+    {
+     "ad": "Yazılı sınav, 09.30",
+     "tarih": "2027-03-16"
+    },
+    {
+     "ad": "Uygulamalı sınav",
+     "bitis": "2027-03-23",
+     "tarih": "2027-03-17"
+    }
+   ],
+   "toplam": 40,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-8.pdf",
+   "id": "mersin-bsb-itfaiye"
+  },
+  {
+   "baslangic": "2027-02-17",
+   "baslik": "1 memur alımı (lise)",
+   "basvuru": "E-posta, belediye",
+   "bitis": "2027-02-19",
+   "eklenme": "2026-12-30T14:04:00.000Z",
+   "il": "Kırşehir",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bilgi": [
+      "KPSS sırasında ilk 5 aday yazılı sınava çağrılıyor",
+      "Atama puanı KPSS ile yazılı sınavın ortalaması"
+     ],
+     "bolumler": [],
+     "egitim": "lise",
+     "ehliyet": "B",
+     "kpss": 70,
+     "tur": "P94",
+     "unvan": "Memur"
+    }
+   ],
+   "kaynak": "https://rayhaber.com/2026/12/mucur-belediyesi-1-memur-alimi-lise-kpss-2027/",
+   "kurum": "Mucur Belediyesi",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "url": "https://www.mucur.bel.tr"
+   },
+   "takvim": [
+    {
+     "ad": "Sınava girecekler ilan edilir",
+     "tarih": "2027-03-05"
+    },
+    {
+     "ad": "Yazılı sınav, 10.00",
+     "tarih": "2027-03-18"
+    }
+   ],
+   "toplam": 1,
+   "url": "https://www.memurlar.net/ilan/87467/mucur-belediye-baskanligi-1-memur-alim-ilani.html",
+   "id": "mucur-memur-lise"
+  },
+  {
+   "baslik": "1 memur alımı",
+   "basvuru": "Resmî ilanda",
+   "bitis": "2027-02-24",
+   "eklenme": "2026-12-30T14:04:00.000Z",
+   "kadrolar": [
+    {
+     "adet": 1,
+     "bolumler": null,
+     "egitim": "lisans",
+     "kpss": 60,
+     "tur": "P3",
+     "unvan": "Memur"
+    }
+   ],
+   "kaynak": "kamuilanradari.com",
+   "kurum": "İç Anadolu Belediyeler Birliği",
+   "toplam": 1,
+   "url": "https://yerelyonetimler.csb.gov.tr/ic-anadolu-belediyeler-birligi-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-480143",
+   "id": "ic-anadolu-belediyeler-birligi"
+  },
+  {
+   "basSaat": "08:30",
+   "baslangic": "2027-03-15",
+   "baslik": "31 zabıta memuru alımı",
+   "basvuru": "Şahsen, belediye",
+   "bitis": "2027-03-19",
+   "eklenme": "2026-12-30T06:04:00.000Z",
+   "il": "İstanbul",
+   "kadrolar": [
+    {
+     "adet": 9,
+     "bolumler": [
+      "Mesleki ve teknik Anadolu lisesi",
+      "Teknik ve endüstri meslek lisesi"
+     ],
+     "cinsiyet": "erkek",
+     "egitim": "lise",
+     "ehliyet": "B",
+     "enErkenDogum": "1997-04-06",
+     "kpss": 65,
+     "sart": [
+      "Boy en az 1,67 m",
+      "Boyun 1 metreyi aşan kısmı ile kilo farkı en çok 10 kg"
+     ],
+     "tur": "P94",
+     "unvan": "Zabıta Memuru (Erkek, lise)"
+    },
+    {
+     "adet": 2,
+     "bolumler": [
+      "Mesleki ve teknik Anadolu lisesi",
+      "Teknik ve endüstri meslek lisesi"
+     ],
+     "cinsiyet": "kadin",
+     "egitim": "lise",
+     "ehliyet": "B",
+     "enErkenDogum": "1997-04-06",
+     "kpss": 65,
+     "sart": [
+      "Boy en az 1,60 m"
+     ],
+     "tur": "P94",
+     "unvan": "Zabıta Memuru (Kadın, lise)"
+    },
+    {
+     "adet": 8,
+     "bolumler": [],
+     "cinsiyet": "erkek",
+     "egitim": "onlisans",
+     "enErkenDogum": "1997-04-06",
+     "kpss": 65,
+     "sart": [
+      "A2 sınıfı (motosiklet) ehliyet var mı?",
+      "Boy en az 1,67 m",
+      "Boyun 1 metreyi aşan kısmı ile kilo farkı en çok 10 kg"
+     ],
+     "tur": "P93",
+     "unvan": "Zabıta Memuru (Erkek, ön lisans)"
+    },
+    {
+     "adet": 2,
+     "bolumler": [],
+     "cinsiyet": "kadin",
+     "egitim": "onlisans",
+     "ehliyet": "B",
+     "enErkenDogum": "1997-04-06",
+     "kpss": 65,
+     "sart": [
+      "Boy en az 1,60 m"
+     ],
+     "tur": "P93",
+     "unvan": "Zabıta Memuru (Kadın, ön lisans)"
+    },
+    {
+     "adet": 10,
+     "bolumler": null,
+     "egitim": "lisans",
+     "ehliyet": "B",
+     "enErkenDogum": "1997-04-06",
+     "kpss": 65,
+     "tur": "P3",
+     "unvan": "Zabıta Memuru (lisans)"
+    }
+   ],
+   "kaynak": "https://kpss.digital/kadro-bulucu/ilan/kadikoy-istanbul-belediye-baskanligi-31-zabita-memuru-alimi-20270315/",
+   "kurum": "Kadıköy Belediyesi",
+   "saat": "16:00",
+   "sonuc": {
+    "durum": "bekleniyor",
+    "url": "https://www.kadikoy.bel.tr"
+   },
+   "takvim": [
+    {
+     "ad": "Sınava girecekler ilan edilir",
+     "tarih": "2027-03-26"
+    },
+    {
+     "ad": "Sözlü sınav, 09.30",
+     "bitis": "2027-04-06",
+     "tarih": "2027-04-05"
+    },
+    {
+     "ad": "Uygulamalı sınav, 09.30",
+     "bitis": "2027-04-08",
+     "tarih": "2027-04-07"
+    }
+   ],
+   "toplam": 31,
+   "url": "https://yerelyonetimler.csb.gov.tr/istanbul-ili-kadikoy-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-duyuru-479840",
+   "id": "kadikoy-zabita"
+  }
+ ]
+}
